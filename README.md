@@ -1,113 +1,79 @@
-# README — Data Dictionary (FAIR / Metadata)
+# Probabilistic Risk Barrier Framework (`B_k = -ln P_severe`)
 
-This repository provides raw SourceData and a reproducible analysis pipeline for the manuscript:
+A reproducible, estimator-agnostic quantitative ecology pipeline for transforming calibrated tail-event probabilities—derived from ordinal severity ratings or thresholded native continuous measurements—into dimensionless probabilistic risk barriers (`B_k(x) = -ln P(S >= k | x)`, units: nats) and additive log-risk contrasts (`Delta B = B_k(x_2) - B_k(x_1) = -ln(P_2 / P_1)`).
 
-**“From ordinal disease scores to probabilistic barriers: a reusable metric for resilience and defense allocation”**
+> **Repository name note:** The repository slug `maslow-index-barrier` is retained for URL continuity from an earlier draft in which companion mean ordinal severity (`S_bar`) was informally called the Maslow index. All current outputs use standard statistical notation (`B_k`, `S_bar`, `Delta B`).
 
-The raw input datasets are provided as CSV files under `data/` and correspond to manuscript Source Data exports.  
-All computations convert ordinal severity scores into a severe-event probability and a Defense Barrier metric.
+## Key Capabilities
+- **Estimator-agnostic post-processing layer:** Accepts calibrated probabilities from empirical Jeffreys proportions, Firth bias-reduced penalized logistic regression, cluster-robust generalized linear models (GLMs), convergence-verified generalized estimating equations (GEEs), proportional-odds ordinal cumulative-link models (CLMs), native continuous percentage regressions mapped to exceedance probabilities, calibrated Random Forests, Extra-Trees, Histogram Gradient Boosting (`HistGradientBoosting`), and Stacking Ensembles.
+- **Design-aware inference:** Biological-plant, accession-block, trial-block, clone, and reef-site clustered bootstrap confidence intervals (2,000 resamples, seed 2026), exact Clopper–Pearson small-sample and cluster-level any-severe-event zero-event bounds, Firth regression under separation, and multi-level sensitivity audits.
+- **Symmetric group-disjoint validation:** Explicit group-disjoint outer and inner cross-validation (`StratifiedGroupKFold` by plant, accession × isolate, or marine ecoregion) with in-pipeline preprocessing, retrospective temporal holdout (`1983–2014` -> `2015–2019` plus unseen-sites-only subset), paired cluster-bootstrap model-comparison CIs, and programmatic overlap audits verifying zero outer and zero inner group overlap (noting this does not alter internal early-stopping partitions inside gradient-boosting estimators).
+- **Cross-platform & container specifications:** Deterministic Python scripts plus Conda (`environment.yml`), `pip` (`requirements.txt`, pinned `environment_lock.txt`), Docker (`Dockerfile`), and Apptainer/Singularity (`Apptainer.def`) recipes. *Note:* Container image builds and execution via Docker/Apptainer were not executed on the Windows development workstation and are provided as portable recipes for Linux/HPC clusters.
 
----
+## Repository Structure
+```text
+├── protocol/
+│   └── analysis_protocol.json              # Frozen analytical protocol and estimand definitions
+├── data_clean/                             # Curated Sorghum CSVs (3,650 unique ratings / 3,974 rows)
+│                                           # and deduplicated CC-BY 4.0 GCBD CSVs (n = 23,193 surveys)
+├── src/
+│   ├── run_all.py                          # Fail-closed CLI orchestrator (--mode, --stage)
+│   ├── curate_data.py                      # Shared raw-record & GCBD deduplication logic
+│   ├── download_gcbd.py                    # BCO-DMO 773466 downloader calling shared GCBD curation
+│   ├── analyze_sorghum.py                  # Case Study 1: 4 defense layers + symmetric grouped CV
+│   ├── audit_native_scales.py              # Native 1–10 vs harmonized 1–5 scale & trial sensitivity
+│   ├── analyze_gcbd_and_scaling.py         # Case Study 2: GCBD (n = 23,193) + 3-run 10^3–10^6 CPU scaling
+│   └── generate_figures_and_tables.py      # Single-source-of-truth figures, tables & Supplementary Data S1
+├── outputs/
+│   ├── sorghum/                            # Case Study 1 statistical tables, 10-decimal OOF predictions & audits
+│   ├── gcbd/                               # Case Study 2 benchmarks (17-feat primary + 18-feat ClimSST sens.) & scaling
+│   ├── tables/                             # Main Tables 1–3 CSVs & Supplementary_Data_S1.xlsx (31 sheets)
+│   ├── figures_main/                       # Main Figs. 1–7 (300 DPI PNG + vector PDF)
+│   └── figures_supp/                       # Supplementary Figs. S1–S3 (300 DPI PNG + vector PDF)
+├── tests/
+│   └── test_barrier_framework.py           # Mathematical, zero-leakage & data-integrity unit tests
+├── Dockerfile                              # Linux container recipe
+├── Apptainer.def                           # HPC Apptainer/Singularity container recipe
+├── environment.yml                         # Conda environment specification
+├── requirements.txt                        # Python pip dependencies
+├── environment_lock.txt                    # Exact reference package versions
+├── CITATION.cff                            # Software citation metadata
+├── SHA256SUMS.txt                          # File-level SHA-256 integrity manifest
+└── LICENSE                                 # MIT License
+```
 
-## 1. Common conventions used across datasets
+## Quick Start (Linux / macOS / Windows)
 
-### 1.1 Ordinal severity score (`score`)
-- `score` is an ordinal disease severity rating on a **1–5** scale.
-- The meaning of each score category follows the original experimental scoring protocol described in the cited manuscripts for this pathosystem.
+### Option 1: Conda / Python (Offline Clean-Replay)
+```bash
+conda env create -f environment.yml
+conda activate probabilistic-barrier
+python -B src/run_all.py --mode clean-replay --stage all
+```
 
-### 1.2 Definition of “severe” outcome
-- We define **severe infection** as `score ≥ k`, where the default threshold is:
-  - **k = 4**
+### Refreshing GCBD Directly from BCO-DMO (Optional)
+```bash
+python -B src/download_gcbd.py
+python -B src/run_all.py --stage gcbd
+python -B src/run_all.py --stage figures
+python -B src/run_all.py --stage test
+```
 
-### 1.3 Severe-event probability
-For each condition group:
-- **Empirical** probability:  
-  `P_severe = n_severe / n_total`, where `n_severe` is the count of observations with `score ≥ k`.
+### Option 2: Docker (Linux / Cloud)
+```bash
+docker build -t probabilistic-barrier:v2.0.0 .
+docker run --rm -v "$(pwd)/outputs:/opt/probabilistic-barrier/outputs" probabilistic-barrier:v2.0.0 --stage all
+```
 
-- **Finite-sample / zero-event correction (Jeffreys-type pseudocount):**  
-  `P_severe_adj = (n_severe + 0.5) / (n_total + 1)`
+### Option 3: Apptainer / Singularity (HPC Clusters)
+```bash
+apptainer build probabilistic-barrier.sif Apptainer.def
+mkdir -p ./outputs
+apptainer run --bind "$(pwd)/outputs:/opt/probabilistic-barrier/outputs" probabilistic-barrier.sif --stage all
+```
 
-### 1.4 Defense Barrier metric
-- `B = −ln(P_severe_adj)`
+## External Dataset Attribution
+Case Study 2 uses the open-access **Global Coral-Bleaching Database (GCBD, 1980–2020)** compiled by van Woesik & Kratochwill (2022, *Scientific Data* 9:20, DOI: `10.1038/s41597-022-01121-y`), archived at BCO-DMO Dataset 773466 (DOI: `10.26008/1912/bco-dmo.773466.2`, License: CC-BY 4.0). Deduplicating exact `Sample_ID` Reef_Check substrate rows (11,179 collapsed), excluding 3 unresolved `'nd'` ecoregion rows, and isolating 8 conflicting `Sample_ID`s yields 23,193 unambiguous unique reef surveys (11,043 sites, 113 named ecoregions, 1983–2019).
 
-This maps severe-event risk onto an additive “barrier height” scale.
-
-### 1.5 Maslow index (stage-weighted score expectation)
-- `mean_score = E[score]`  
-This is numerically the mean ordinal score but interpreted as a stage-weighted progression index.
-
----
-
-## 2. Input files under `data/`
-
-> Note on identifiers: some datasets use `host`, others use `accession`.  
-> Both represent plant genotype/clone identifiers as provided in the original SourceData exports.  
-> We keep original column names to preserve provenance.
-
-### 2.1 `Figure2_SourceData.csv` — Surface integrity dataset
-**Purpose:** Effect of tissue identity and surface treatment on severe infection probability.
-
-**Columns**
-- `host` (string): host genotype/clone ID (e.g., `BTx623`, `PI609251`, `SH1152`, `TAM428`)
-- `isolate` (string): pathogen isolate ID
-- `tissue` (string): tissue region (`blade`, `midrib`)
-- `surface_treatment` (string): surface condition (`Control`, `Imprinting`, `Tween 20`, `Rubbed`)
-- `score` (integer): ordinal severity score (1–5)
-
-### 2.2 `Figure3_SourceData.csv` — Regrowth resilience dataset
-**Purpose:** Compare severe infection risk before vs. after regrowth.
-
-**Columns**
-- `host` (string): host genotype ID
-- `isolate` (string): pathogen isolate ID
-- `round` (integer): experimental round
-  - `1` = pre-cut
-  - `2` = post-regrowth
-- `score` (integer): ordinal severity score (1–5)
-
-**Data integrity note:** `round` should not contain missing values.
-
-### 2.3 `Figure4_SourceData.csv` — Tissue depth dataset (leaf vs rhizome)
-**Purpose:** Compare leaf vs rhizome defense depth and host life-history contrast.
-
-**Columns**
-- `Experiment_ID` (string): experimental batch ID
-- `accession` (string): host genotype/clone ID
-- `isolate` (string): pathogen isolate ID
-- `tissue` (string): tissue type (`leaf`, `rhizome`)
-- `score` (integer): ordinal severity score (1–5)
-
-**Derived field used in analysis**
-- `host_type` (string): inferred from `accession` naming convention:
-  - accessions starting with `SH` → `Johnsongrass`
-  - otherwise → `Sorghum`
-
-### 2.4 `Figure5_SourceData.csv` — Mature stage population (GS6) dataset
-**Purpose:** show clone-level heterogeneity in mature Johnsongrass population.
-
-**Columns**
-- `accession` (string): clone ID (e.g., `SH1152`, `SH1130`, etc.)
-- `growth_stage` (string): stage label (e.g., `GS6`)
-- `score` (integer): ordinal severity score (1–5)
-
----
-
-## 3. Outputs generated by the tables-only pipeline
-
-Running:
-
-`python src/reproducible_analysis.py --data data --out outputs`
-
-creates CSV tables under:
-
-`outputs/tables/`
-
-Key outputs include:
-- `surface_metrics.csv` (group summaries for surface dataset)
-- `glm_surface_params.csv` (GLM coefficients for surface dataset)
-- `glm_surface_predicted.csv` (GLM predicted probabilities on unique design grid)
-- `regrowth_metrics.csv`, `glm_regrowth_params.csv`, `glm_regrowth_predicted.csv`
-- `depth_metrics.csv`, `glm_depth_params.csv`, `glm_depth_predicted.csv`
-- `gs6_metrics.csv`
-
-These tables are intended to reproduce the manuscript’s numerical results independent of figure rendering.
+## License
+MIT License. See `LICENSE` for details.

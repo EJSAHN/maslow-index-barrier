@@ -1,0 +1,12 @@
+accession,host_type,organ_status,leaf_n,leaf_k,leaf_P_jef,leaf_B_jef,leaf_B_ci_lo,leaf_B_ci_hi,rhiz_n,rhiz_k,rhiz_P_jef,rhiz_B_jef,rhiz_B_ci_lo,rhiz_B_ci_hi,Delta_B_organ_rhiz_minus_leaf
+BTx623,Sorghum,missing_organ_undefined_NA,36,8,0.2297,1.4709,0.9782,2.1975,0,,,,,,
+SC748-5,Sorghum,missing_organ_undefined_NA,36,1,0.0405,3.2055,2.099,5.8046,0,,,,,,
+SH1030,Johnsongrass,measured_both_organs,36,4,0.1216,2.1068,1.4152,3.2522,36,1.0,0.0405,3.2055,2.099,5.8046,1.0986
+SH1094,Johnsongrass,measured_both_organs,36,0,0.0135,4.3041,2.7039,11.2095,36,0.0,0.0135,4.3041,2.7039,11.2095,0.0
+SH1136,Johnsongrass,measured_both_organs,36,13,0.3649,1.0082,0.6466,1.5152,36,3.0,0.0946,2.3582,1.58,3.7284,1.3499
+SH1152,Johnsongrass,measured_both_organs,36,0,0.0135,4.3041,2.7039,11.2095,36,0.0,0.0135,4.3041,2.7039,11.2095,0.0
+SH1229,Johnsongrass,measured_both_organs,36,1,0.0405,3.2055,2.099,5.8046,36,0.0,0.0135,4.3041,2.7039,11.2095,1.0986
+SH1247,Johnsongrass,measured_both_organs,36,6,0.1757,1.7391,1.1658,2.6214,36,6.0,0.1757,1.7391,1.1658,2.6214,0.0
+SH1337,Johnsongrass,measured_both_organs,36,0,0.0135,4.3041,2.7039,11.2095,36,0.0,0.0135,4.3041,2.7039,11.2095,0.0
+SH1450,Johnsongrass,measured_both_organs,36,3,0.0946,2.3582,1.58,3.7284,36,0.0,0.0135,4.3041,2.7039,11.2095,1.9459
+SH1484,Johnsongrass,measured_both_organs,36,0,0.0135,4.3041,2.7039,11.2095,36,0.0,0.0135,4.3041,2.7039,11.2095,0.0

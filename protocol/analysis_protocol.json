@@ -1,0 +1,97 @@
+{
+  "protocol_version": "2.0.0",
+  "frozen_date": "2026-12-25",
+  "random_seed": 2026,
+  "bootstrap_replicates": 2000,
+  "confidence_level": 0.95,
+  "conceptual_definition": {
+    "metric": "B_k(x) = -ln(P(S >= k | x)) [dimensionless information-theoretic surprisal, units: nats]",
+    "contrast": "Delta_B = B_k(x2) - B_k(x1) = -ln(P_2 / P_1) [negative log risk ratio]",
+    "estimator_agnostic": true
+  },
+  "case_study_1_sorghum": {
+    "unique_source_ratings": 3650,
+    "total_analysis_rows": 3974,
+    "shared_control_blade_spots": 324,
+    "surface_integrity": {
+      "published_reference": "Ahn et al. (2021) Crops 1:111-117, DOI:10.3390/crops1030011",
+      "primary_unit": "individual integer spot rating (1-5 excised-leaf microscopy scale, n=1952 spots across 36 plants)",
+      "treatments": [
+        "Control",
+        "Rubbed",
+        "Tween 20"
+      ],
+      "primary_threshold": 4,
+      "sensitivity_thresholds": [
+        3,
+        4,
+        5
+      ],
+      "clustering_unit": "plant_uid"
+    },
+    "regrowth_comparison": {
+      "published_reference": "Ahn et al. (2021) Crops 1:111-117; Ahn et al. (2020b) Sci. Rep. 10:22320",
+      "primary_unit": "1224 individual integer ratings (900 Round 1 leaf segments [5 leaves x 3 parts] preserving native 1-10 scale + 324 Round 2 Control blade spots reused from surface assay)",
+      "primary_clustering_unit": "plant_round_uid (56 round-specific plant labels)",
+      "sensitivity_subsets": [
+        "primary_round_specific_n1224",
+        "sens_nominal_linked_n1224",
+        "sens_plant1to5_round_specific_n1080",
+        "sens_plant1to5_nominal_linked_n1080",
+        "sens_r2_plant_mean_n1008",
+        "sens_exclude_M102_n1223"
+      ]
+    },
+    "organ_depth": {
+      "published_reference": "Ahn et al. (2022) Physiol. Mol. Plant Pathol. 121:101860, DOI:10.1016/j.pmpp.2022.101860",
+      "primary_unit": "720 individual integer tissue-segment ratings across 4 isolates (AMP20, AMP27, AMP77, FSP53) and 3 sequential 3-segment trials",
+      "annual_rhizome_handling": "Structurally absent (NA), never assigned zero",
+      "clustering_units": [
+        "acc_iso_uid (36)",
+        "acc_iso_trial_uid (108)",
+        "accession (9)"
+      ]
+    },
+    "mature_stage_gs6": {
+      "published_reference": "Ahn et al. (2020a) Plant Health Prog. 21:60-62, DOI:10.1094/PHP-11-19-0084-RS",
+      "primary_unit": "78 whole-plant greenhouse ratings at post-panicle emergence (26 clones x 3 trials)",
+      "thresholds": [
+        3,
+        4
+      ]
+    }
+  },
+  "case_study_2_gcbd": {
+    "dataset": "Global Coral-Bleaching Database (GCBD, 1980-2020)",
+    "source_doi": "10.26008/1912/bco-dmo.773466.2",
+    "paper_doi": "10.1038/s41597-022-01121-y",
+    "license": "CC-BY-4.0",
+    "raw_rows_total": 41361,
+    "substrate_duplicates_collapsed": 11179,
+    "conflicting_sample_ids_excluded": 8,
+    "primary_unique_surveys": 23193,
+    "primary_unique_sites": 11043,
+    "primary_named_ecoregions": 113,
+    "feature_policy": "14 numeric predictors (ClimSST excluded due to 4,167/23,193 rows at 262.15 K [-11 C]) + 1 categorical predictor (Exposure, 3 levels) = 17 encoded features; 18-feature with-ClimSST benchmark retained as audit-triggered sensitivity",
+    "saved_oof_precision_decimals": 10,
+    "primary_threshold": ">30% bleaching (S >= 4)",
+    "sensitivity_thresholds": [
+      ">10% (S >= 3)",
+      ">50% (S == 5)"
+    ],
+    "temporal_holdout": "Retrospective holdout: Train 1983-2014 -> Test 2015-2019 (all sites and unseen-sites-only subset)"
+  },
+  "computational_scalability": {
+    "sample_sizes": [
+      1000,
+      10000,
+      23193,
+      100000,
+      500000,
+      1000000
+    ],
+    "n_features_model": 17,
+    "replicates_per_size": 3,
+    "sampling_mode": "repeated_timings_on_same_resampled_row_expansion_preprocessing_excluded"
+  }
+}

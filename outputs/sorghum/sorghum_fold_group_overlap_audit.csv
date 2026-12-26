@@ -1,0 +1,16 @@
+dataset,outer_fold,group_col,outer_train_n,outer_test_n,outer_group_overlap,inner_n_splits,inner_group_overlap_total
+Surface_Integrity,0,plant_uid,1572,380,0,3,0
+Surface_Integrity,1,plant_uid,1574,378,0,3,0
+Surface_Integrity,2,plant_uid,1518,434,0,3,0
+Surface_Integrity,3,plant_uid,1570,382,0,3,0
+Surface_Integrity,4,plant_uid,1574,378,0,3,0
+Regrowth_Resilience,0,plant_uid,981,243,0,3,0
+Regrowth_Resilience,1,plant_uid,981,243,0,3,0
+Regrowth_Resilience,2,plant_uid,981,243,0,3,0
+Regrowth_Resilience,3,plant_uid,981,243,0,3,0
+Regrowth_Resilience,4,plant_uid,972,252,0,3,0
+Tissue_Depth,0,acc_iso_uid,576,144,0,3,0
+Tissue_Depth,1,acc_iso_uid,576,144,0,3,0
+Tissue_Depth,2,acc_iso_uid,576,144,0,3,0
+Tissue_Depth,3,acc_iso_uid,585,135,0,3,0
+Tissue_Depth,4,acc_iso_uid,567,153,0,3,0

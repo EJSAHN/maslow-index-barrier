@@ -1,0 +1,1953 @@
+host,host_type,plant_uid,plant_round_uid,plant_num,plant_label_raw,is_extra_sample,isolate,tissue,surface_treatment,obs_unit,spot_index,n_spots_in_cell,score,raw_cell
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,blade,Control,leaf_spot,1,3,3,B4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,blade,Control,leaf_spot,2,3,1,B4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,blade,Control,leaf_spot,3,3,5,B4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,midrib,Control,leaf_spot,1,3,2,D4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,midrib,Control,leaf_spot,2,3,1,D4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,midrib,Control,leaf_spot,3,3,1,D4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,blade,Rubbed,leaf_spot,1,3,1,F4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,blade,Rubbed,leaf_spot,2,3,3,F4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,blade,Rubbed,leaf_spot,3,3,2,F4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,midrib,Rubbed,leaf_spot,3,3,2,H4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,blade,Tween 20,leaf_spot,2,3,2,J4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,midrib,Tween 20,leaf_spot,1,3,4,L4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,blade,Control,leaf_spot,1,3,2,N4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,blade,Control,leaf_spot,2,3,1,N4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,blade,Control,leaf_spot,3,3,1,N4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,midrib,Control,leaf_spot,1,3,2,P4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,midrib,Control,leaf_spot,2,3,2,P4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,midrib,Control,leaf_spot,3,3,1,P4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,1,4,2,R4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,2,4,1,R4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,3,4,2,R4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,4,4,2,R4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,1,4,2,T4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,2,4,2,T4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,3,4,2,T4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,4,4,1,T4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,blade,Tween 20,leaf_spot,1,3,1,V4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,blade,Tween 20,leaf_spot,3,3,1,V4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,midrib,Tween 20,leaf_spot,2,3,2,X4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,blade,Control,leaf_spot,1,3,4,Z4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,blade,Control,leaf_spot,2,3,3,Z4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,blade,Control,leaf_spot,3,3,2,Z4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,blade,Rubbed,leaf_spot,2,3,1,AD4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,blade,Rubbed,leaf_spot,3,3,2,AD4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,1,4,5,AH4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,2,4,1,AH4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,3,4,5,AH4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,4,4,5,AH4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,1,4,1,AJ4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,2,4,1,AJ4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,3,4,1,AJ4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,4,4,1,AJ4
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,blade,Control,leaf_spot,1,3,2,B5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,blade,Control,leaf_spot,2,3,2,B5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,blade,Control,leaf_spot,3,3,2,B5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,midrib,Control,leaf_spot,1,3,1,D5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,midrib,Control,leaf_spot,2,3,1,D5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,midrib,Control,leaf_spot,3,3,1,D5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,blade,Rubbed,leaf_spot,1,3,1,F5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,blade,Rubbed,leaf_spot,2,3,2,F5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,blade,Rubbed,leaf_spot,3,3,1,F5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,blade,Tween 20,leaf_spot,1,3,1,J5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,blade,Tween 20,leaf_spot,2,3,1,J5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,blade,Tween 20,leaf_spot,3,3,1,J5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,blade,Control,leaf_spot,1,3,2,N5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,blade,Control,leaf_spot,2,3,1,N5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,blade,Control,leaf_spot,3,3,1,N5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,midrib,Control,leaf_spot,1,3,1,P5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,midrib,Control,leaf_spot,2,3,2,P5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,midrib,Control,leaf_spot,3,3,2,P5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,blade,Rubbed,leaf_spot,1,3,2,R5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,blade,Rubbed,leaf_spot,2,3,1,R5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,blade,Rubbed,leaf_spot,3,3,1,R5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,midrib,Rubbed,leaf_spot,1,3,2,T5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,blade,Tween 20,leaf_spot,1,3,1,V5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,blade,Tween 20,leaf_spot,3,3,1,V5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,midrib,Tween 20,leaf_spot,2,3,2,X5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,blade,Control,leaf_spot,1,3,1,Z5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,blade,Control,leaf_spot,2,3,1,Z5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,blade,Control,leaf_spot,3,3,2,Z5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,blade,Rubbed,leaf_spot,1,3,1,AD5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,blade,Rubbed,leaf_spot,2,3,1,AD5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,blade,Rubbed,leaf_spot,3,3,2,AD5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,midrib,Rubbed,leaf_spot,2,3,2,AF5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,blade,Tween 20,leaf_spot,1,3,2,AH5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,blade,Tween 20,leaf_spot,2,3,1,AH5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,blade,Tween 20,leaf_spot,3,3,1,AH5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,Plant 2,False,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ5
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,blade,Control,leaf_spot,1,3,2,B6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,blade,Control,leaf_spot,2,3,2,B6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,blade,Control,leaf_spot,3,3,2,B6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,midrib,Control,leaf_spot,1,3,2,D6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,midrib,Control,leaf_spot,2,3,1,D6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,midrib,Control,leaf_spot,3,3,1,D6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,blade,Rubbed,leaf_spot,1,3,2,F6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,blade,Rubbed,leaf_spot,2,3,2,F6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,blade,Rubbed,leaf_spot,3,3,1,F6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,midrib,Rubbed,leaf_spot,2,3,1,H6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,blade,Tween 20,leaf_spot,1,3,1,J6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,blade,Tween 20,leaf_spot,2,3,2,J6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,blade,Tween 20,leaf_spot,3,3,2,J6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,blade,Control,leaf_spot,1,3,2,N6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,blade,Control,leaf_spot,2,3,1,N6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,blade,Control,leaf_spot,3,3,1,N6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,midrib,Control,leaf_spot,1,3,1,P6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,midrib,Control,leaf_spot,2,3,1,P6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,midrib,Control,leaf_spot,3,3,1,P6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,1,4,1,R6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,2,4,1,R6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,3,4,1,R6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,4,4,1,R6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,1,4,1,T6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,2,4,1,T6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,3,4,1,T6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,4,4,1,T6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,blade,Tween 20,leaf_spot,1,3,1,V6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,blade,Tween 20,leaf_spot,3,3,1,V6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,blade,Control,leaf_spot,1,3,1,Z6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,blade,Control,leaf_spot,2,3,1,Z6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,blade,Control,leaf_spot,3,3,1,Z6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,midrib,Control,leaf_spot,3,3,2,AB6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,blade,Rubbed,leaf_spot,1,3,2,AD6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,blade,Rubbed,leaf_spot,2,3,1,AD6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,blade,Rubbed,leaf_spot,3,3,1,AD6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,blade,Tween 20,leaf_spot,1,3,1,AH6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,blade,Tween 20,leaf_spot,2,3,2,AH6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,blade,Tween 20,leaf_spot,3,3,2,AH6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,Plant 3,False,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ6
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,blade,Control,leaf_spot,1,3,5,B7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,blade,Control,leaf_spot,2,3,5,B7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,blade,Control,leaf_spot,3,3,5,B7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,midrib,Control,leaf_spot,1,3,2,D7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,midrib,Control,leaf_spot,2,3,1,D7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,midrib,Control,leaf_spot,3,3,1,D7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,blade,Rubbed,leaf_spot,1,3,1,F7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,midrib,Rubbed,leaf_spot,2,3,1,H7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,blade,Tween 20,leaf_spot,3,3,2,J7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,blade,Control,leaf_spot,1,3,1,N7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,blade,Control,leaf_spot,2,3,1,N7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,blade,Control,leaf_spot,3,3,1,N7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,midrib,Control,leaf_spot,1,3,1,P7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,midrib,Control,leaf_spot,2,3,1,P7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,midrib,Control,leaf_spot,3,3,1,P7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,blade,Rubbed,leaf_spot,1,3,1,R7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,blade,Rubbed,leaf_spot,2,3,1,R7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,blade,Rubbed,leaf_spot,3,3,2,R7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,blade,Tween 20,leaf_spot,1,3,1,V7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,blade,Tween 20,leaf_spot,3,3,1,V7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,blade,Control,leaf_spot,1,3,5,Z7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,blade,Control,leaf_spot,2,3,4,Z7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,blade,Control,leaf_spot,3,3,5,Z7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,blade,Tween 20,leaf_spot,2,3,2,AH7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,Plant 4,False,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ7
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,blade,Control,leaf_spot,1,3,5,B8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,blade,Control,leaf_spot,2,3,4,B8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,blade,Control,leaf_spot,3,3,5,B8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,midrib,Control,leaf_spot,1,3,1,D8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,midrib,Control,leaf_spot,2,3,1,D8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,midrib,Control,leaf_spot,3,3,2,D8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,blade,Rubbed,leaf_spot,1,3,4,F8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,blade,Rubbed,leaf_spot,2,3,4,F8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,blade,Rubbed,leaf_spot,3,3,4,F8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,midrib,Rubbed,leaf_spot,2,3,1,H8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,midrib,Rubbed,leaf_spot,3,3,2,H8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,midrib,Tween 20,leaf_spot,2,3,2,L8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,blade,Control,leaf_spot,1,3,4,N8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,blade,Control,leaf_spot,2,3,1,N8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,blade,Control,leaf_spot,3,3,2,N8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,midrib,Control,leaf_spot,1,3,1,P8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,midrib,Control,leaf_spot,2,3,1,P8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,midrib,Control,leaf_spot,3,3,2,P8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,blade,Rubbed,leaf_spot,1,3,1,R8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,blade,Rubbed,leaf_spot,2,3,1,R8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,blade,Rubbed,leaf_spot,3,3,1,R8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,1,4,1,V8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,2,4,5,V8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,3,4,1,V8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,4,4,1,V8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,1,4,1,X8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,2,4,1,X8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,3,4,1,X8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,4,4,1,X8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,blade,Control,leaf_spot,1,3,3,Z8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,blade,Control,leaf_spot,2,3,5,Z8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,blade,Control,leaf_spot,3,3,5,Z8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,blade,Tween 20,leaf_spot,2,3,2,AH8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,blade,Tween 20,leaf_spot,3,3,1,AH8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,Plant 5,False,FSP53,midrib,Tween 20,leaf_spot,3,3,2,AJ8
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,blade,Control,leaf_spot,1,3,2,B9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,blade,Control,leaf_spot,2,3,2,B9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,blade,Control,leaf_spot,3,3,2,B9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,midrib,Control,leaf_spot,1,3,2,D9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,midrib,Control,leaf_spot,2,3,1,D9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,midrib,Control,leaf_spot,3,3,2,D9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,blade,Rubbed,leaf_spot,1,3,4,F9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,blade,Rubbed,leaf_spot,2,3,2,F9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,blade,Rubbed,leaf_spot,3,3,2,F9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,midrib,Rubbed,leaf_spot,3,3,2,H9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,blade,Tween 20,leaf_spot,3,3,3,J9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,blade,Control,leaf_spot,1,3,1,N9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,blade,Control,leaf_spot,2,3,2,N9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,blade,Control,leaf_spot,3,3,2,N9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,midrib,Control,leaf_spot,1,3,1,P9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,midrib,Control,leaf_spot,2,3,1,P9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,midrib,Control,leaf_spot,3,3,2,P9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,blade,Rubbed,leaf_spot,1,3,1,R9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,blade,Rubbed,leaf_spot,2,3,1,R9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,blade,Rubbed,leaf_spot,3,3,1,R9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,midrib,Rubbed,leaf_spot,1,3,2,T9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,midrib,Rubbed,leaf_spot,3,3,2,T9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,blade,Tween 20,leaf_spot,1,3,1,V9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,blade,Tween 20,leaf_spot,3,3,1,V9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,blade,Control,leaf_spot,1,3,4,Z9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,blade,Control,leaf_spot,2,3,1,Z9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,blade,Control,leaf_spot,3,3,1,Z9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,blade,Rubbed,leaf_spot,1,3,1,AD9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,blade,Tween 20,leaf_spot,2,3,1,AH9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,blade,Tween 20,leaf_spot,3,3,2,AH9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,Plant 6,False,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ9
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,blade,Control,leaf_spot,1,3,5,B11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,blade,Control,leaf_spot,2,3,5,B11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,blade,Control,leaf_spot,3,3,1,B11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,midrib,Control,leaf_spot,1,3,3,D11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,midrib,Control,leaf_spot,2,3,2,D11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,midrib,Control,leaf_spot,3,3,1,D11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,midrib,Rubbed,leaf_spot,2,3,4,H11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,midrib,Rubbed,leaf_spot,3,3,4,H11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,midrib,Tween 20,leaf_spot,1,3,3,L11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,midrib,Tween 20,leaf_spot,2,3,5,L11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,AMP27,midrib,Tween 20,leaf_spot,3,3,4,L11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,blade,Control,leaf_spot,1,3,2,N11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,blade,Control,leaf_spot,2,3,2,N11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,blade,Control,leaf_spot,3,3,5,N11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,midrib,Control,leaf_spot,1,3,2,P11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,midrib,Control,leaf_spot,2,3,1,P11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,midrib,Control,leaf_spot,3,3,2,P11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,1,3,5,R11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,2,3,5,R11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,3,3,5,R11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,1,3,2,T11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,2,3,5,T11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,3,3,5,T11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,blade,Tween 20,leaf_spot,1,3,5,V11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,blade,Tween 20,leaf_spot,2,3,5,V11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,blade,Tween 20,leaf_spot,3,3,5,V11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP35,midrib,Tween 20,leaf_spot,3,3,3,X11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,blade,Control,leaf_spot,1,3,5,Z11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,blade,Control,leaf_spot,2,3,5,Z11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,blade,Control,leaf_spot,3,3,5,Z11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,midrib,Control,leaf_spot,1,3,2,AB11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,midrib,Control,leaf_spot,3,3,2,AB11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,midrib,Rubbed,leaf_spot,1,3,5,AF11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,midrib,Rubbed,leaf_spot,2,3,3,AF11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,midrib,Rubbed,leaf_spot,3,3,3,AF11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,1,3,2,AJ11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,2,3,2,AJ11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,3,3,5,AJ11
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,blade,Control,leaf_spot,1,3,5,B12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,blade,Control,leaf_spot,2,3,5,B12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,blade,Control,leaf_spot,3,3,5,B12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,midrib,Control,leaf_spot,1,3,5,D12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,midrib,Control,leaf_spot,2,3,5,D12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,midrib,Control,leaf_spot,3,3,5,D12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,midrib,Rubbed,leaf_spot,1,3,5,H12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,midrib,Rubbed,leaf_spot,3,3,5,H12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,midrib,Tween 20,leaf_spot,1,3,5,L12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,midrib,Tween 20,leaf_spot,2,3,5,L12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,AMP27,midrib,Tween 20,leaf_spot,3,3,5,L12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,blade,Control,leaf_spot,1,3,5,N12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,blade,Control,leaf_spot,2,3,5,N12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,blade,Control,leaf_spot,3,3,5,N12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,midrib,Control,leaf_spot,1,3,4,P12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,midrib,Control,leaf_spot,2,3,4,P12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,midrib,Control,leaf_spot,3,3,5,P12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,blade,Rubbed,leaf_spot,1,3,5,R12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,blade,Rubbed,leaf_spot,2,3,5,R12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,blade,Rubbed,leaf_spot,3,3,5,R12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,midrib,Rubbed,leaf_spot,1,3,5,T12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,midrib,Rubbed,leaf_spot,2,3,3,T12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,midrib,Rubbed,leaf_spot,3,3,5,T12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,blade,Tween 20,leaf_spot,1,3,5,V12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,blade,Tween 20,leaf_spot,2,3,5,V12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,blade,Tween 20,leaf_spot,3,3,5,V12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,midrib,Tween 20,leaf_spot,1,3,5,X12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,midrib,Tween 20,leaf_spot,2,3,5,X12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP35,midrib,Tween 20,leaf_spot,3,3,5,X12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,blade,Control,leaf_spot,1,3,5,Z12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,blade,Control,leaf_spot,2,3,5,Z12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,blade,Control,leaf_spot,3,3,5,Z12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,midrib,Control,leaf_spot,1,3,5,AB12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,midrib,Control,leaf_spot,2,3,5,AB12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,midrib,Control,leaf_spot,3,3,3,AB12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,midrib,Rubbed,leaf_spot,1,3,5,AF12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,midrib,Rubbed,leaf_spot,2,3,3,AF12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,midrib,Tween 20,leaf_spot,1,3,5,AJ12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,midrib,Tween 20,leaf_spot,2,3,5,AJ12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,Plant 2,False,FSP53,midrib,Tween 20,leaf_spot,3,3,5,AJ12
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,blade,Control,leaf_spot,1,3,5,B13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,blade,Control,leaf_spot,2,3,5,B13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,blade,Control,leaf_spot,3,3,5,B13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,midrib,Control,leaf_spot,1,3,5,D13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,midrib,Control,leaf_spot,2,3,5,D13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,midrib,Control,leaf_spot,3,3,5,D13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,midrib,Rubbed,leaf_spot,1,3,5,H13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,midrib,Rubbed,leaf_spot,2,3,5,H13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,midrib,Rubbed,leaf_spot,3,3,5,H13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,midrib,Tween 20,leaf_spot,1,3,5,L13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,midrib,Tween 20,leaf_spot,2,3,4,L13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,AMP27,midrib,Tween 20,leaf_spot,3,3,4,L13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,blade,Control,leaf_spot,1,3,5,N13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,blade,Control,leaf_spot,2,3,5,N13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,blade,Control,leaf_spot,3,3,5,N13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,midrib,Control,leaf_spot,1,3,1,P13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,midrib,Control,leaf_spot,2,3,1,P13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,midrib,Control,leaf_spot,3,3,4,P13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,1,3,5,R13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,2,3,5,R13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,3,3,5,R13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,1,3,5,T13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,2,3,5,T13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,3,3,5,T13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,blade,Tween 20,leaf_spot,1,3,5,V13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,blade,Tween 20,leaf_spot,2,3,5,V13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,blade,Tween 20,leaf_spot,3,3,5,V13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,midrib,Tween 20,leaf_spot,1,3,5,X13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,midrib,Tween 20,leaf_spot,2,3,5,X13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,blade,Control,leaf_spot,1,3,5,Z13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,blade,Control,leaf_spot,2,3,5,Z13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,blade,Control,leaf_spot,3,3,5,Z13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,midrib,Control,leaf_spot,1,3,4,AB13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,midrib,Control,leaf_spot,2,3,5,AB13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,midrib,Control,leaf_spot,3,3,5,AB13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,midrib,Rubbed,leaf_spot,1,3,5,AF13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,midrib,Rubbed,leaf_spot,2,3,2,AF13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,midrib,Rubbed,leaf_spot,3,3,5,AF13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,midrib,Tween 20,leaf_spot,1,3,5,AJ13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,midrib,Tween 20,leaf_spot,2,3,5,AJ13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,Plant 3,False,FSP53,midrib,Tween 20,leaf_spot,3,3,3,AJ13
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,blade,Control,leaf_spot,1,3,5,B14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,blade,Control,leaf_spot,2,3,5,B14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,blade,Control,leaf_spot,3,3,5,B14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,midrib,Control,leaf_spot,1,3,2,D14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,midrib,Control,leaf_spot,2,3,4,D14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,midrib,Control,leaf_spot,3,3,5,D14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,midrib,Rubbed,leaf_spot,1,3,4,H14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,midrib,Rubbed,leaf_spot,2,3,4,H14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,midrib,Rubbed,leaf_spot,3,3,5,H14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,midrib,Tween 20,leaf_spot,1,3,5,L14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,midrib,Tween 20,leaf_spot,2,3,5,L14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,AMP27,midrib,Tween 20,leaf_spot,3,3,5,L14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,blade,Control,leaf_spot,1,3,5,N14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,blade,Control,leaf_spot,2,3,5,N14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,blade,Control,leaf_spot,3,3,5,N14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,midrib,Control,leaf_spot,1,3,2,P14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,midrib,Control,leaf_spot,2,3,4,P14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,midrib,Control,leaf_spot,3,3,4,P14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,blade,Rubbed,leaf_spot,1,3,5,R14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,blade,Rubbed,leaf_spot,2,3,5,R14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,blade,Rubbed,leaf_spot,3,3,5,R14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,midrib,Rubbed,leaf_spot,1,3,4,T14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,midrib,Rubbed,leaf_spot,2,3,5,T14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,midrib,Rubbed,leaf_spot,3,3,3,T14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,blade,Tween 20,leaf_spot,1,3,5,V14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,blade,Tween 20,leaf_spot,2,3,5,V14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,blade,Tween 20,leaf_spot,3,3,5,V14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,midrib,Tween 20,leaf_spot,1,3,5,X14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,midrib,Tween 20,leaf_spot,2,3,4,X14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,blade,Control,leaf_spot,1,3,5,Z14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,blade,Control,leaf_spot,2,3,5,Z14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,blade,Control,leaf_spot,3,3,5,Z14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,midrib,Control,leaf_spot,1,3,4,AB14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,midrib,Control,leaf_spot,2,3,5,AB14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,midrib,Control,leaf_spot,3,3,5,AB14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,midrib,Rubbed,leaf_spot,1,3,3,AF14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,midrib,Rubbed,leaf_spot,2,3,3,AF14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,midrib,Tween 20,leaf_spot,1,3,5,AJ14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,midrib,Tween 20,leaf_spot,2,3,5,AJ14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,Plant 4,False,FSP53,midrib,Tween 20,leaf_spot,3,3,5,AJ14
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,blade,Control,leaf_spot,1,3,5,B15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,blade,Control,leaf_spot,2,3,5,B15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,blade,Control,leaf_spot,3,3,5,B15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,midrib,Control,leaf_spot,1,3,4,D15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,midrib,Control,leaf_spot,2,3,4,D15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,midrib,Control,leaf_spot,3,3,5,D15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,midrib,Rubbed,leaf_spot,1,3,5,H15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,midrib,Rubbed,leaf_spot,2,3,4,H15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,midrib,Rubbed,leaf_spot,3,3,5,H15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,midrib,Tween 20,leaf_spot,1,3,2,L15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,midrib,Tween 20,leaf_spot,2,3,3,L15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,AMP27,midrib,Tween 20,leaf_spot,3,3,3,L15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,blade,Control,leaf_spot,1,3,5,N15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,blade,Control,leaf_spot,2,3,5,N15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,blade,Control,leaf_spot,3,3,5,N15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,midrib,Control,leaf_spot,1,3,2,P15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,midrib,Control,leaf_spot,2,3,4,P15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,midrib,Control,leaf_spot,3,3,4,P15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,blade,Rubbed,leaf_spot,1,3,5,R15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,blade,Rubbed,leaf_spot,2,3,5,R15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,blade,Rubbed,leaf_spot,3,3,5,R15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,midrib,Rubbed,leaf_spot,3,3,2,T15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,1,3,4,V15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,2,3,5,V15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,3,3,5,V15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,2,3,2,X15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,3,3,4,X15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,blade,Control,leaf_spot,1,3,5,Z15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,blade,Control,leaf_spot,2,3,5,Z15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,blade,Control,leaf_spot,3,3,5,Z15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,midrib,Control,leaf_spot,2,3,4,AB15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,midrib,Control,leaf_spot,3,3,3,AB15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,midrib,Rubbed,leaf_spot,1,3,4,AF15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,midrib,Rubbed,leaf_spot,2,3,4,AF15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,midrib,Rubbed,leaf_spot,3,3,2,AF15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,midrib,Tween 20,leaf_spot,1,3,2,AJ15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,midrib,Tween 20,leaf_spot,2,3,3,AJ15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,Plant 5,False,FSP53,midrib,Tween 20,leaf_spot,3,3,4,AJ15
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,blade,Control,leaf_spot,1,3,5,B16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,blade,Control,leaf_spot,2,3,5,B16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,blade,Control,leaf_spot,3,3,5,B16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,midrib,Control,leaf_spot,1,3,4,D16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,midrib,Control,leaf_spot,2,3,5,D16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,midrib,Control,leaf_spot,3,3,4,D16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,midrib,Rubbed,leaf_spot,1,3,2,H16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,midrib,Rubbed,leaf_spot,3,3,4,H16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,midrib,Tween 20,leaf_spot,1,3,3,L16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,midrib,Tween 20,leaf_spot,2,3,4,L16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,blade,Control,leaf_spot,1,3,5,N16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,blade,Control,leaf_spot,2,3,5,N16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,blade,Control,leaf_spot,3,3,5,N16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,midrib,Control,leaf_spot,1,3,1,P16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,midrib,Control,leaf_spot,2,3,1,P16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,midrib,Control,leaf_spot,3,3,4,P16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,blade,Rubbed,leaf_spot,1,3,5,R16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,blade,Rubbed,leaf_spot,2,3,5,R16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,blade,Rubbed,leaf_spot,3,3,5,R16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,midrib,Rubbed,leaf_spot,2,3,3,T16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,blade,Tween 20,leaf_spot,1,3,5,V16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,blade,Tween 20,leaf_spot,2,3,5,V16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,blade,Tween 20,leaf_spot,3,3,5,V16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,midrib,Tween 20,leaf_spot,2,3,2,X16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP35,midrib,Tween 20,leaf_spot,3,3,4,X16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,blade,Control,leaf_spot,1,3,5,Z16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,blade,Control,leaf_spot,2,3,5,Z16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,blade,Control,leaf_spot,3,3,5,Z16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,midrib,Control,leaf_spot,1,3,4,AB16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,midrib,Control,leaf_spot,2,3,3,AB16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,midrib,Control,leaf_spot,3,3,4,AB16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,midrib,Rubbed,leaf_spot,1,3,5,AF16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,midrib,Rubbed,leaf_spot,2,3,4,AF16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,midrib,Rubbed,leaf_spot,3,3,4,AF16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,midrib,Tween 20,leaf_spot,1,3,4,AJ16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,Plant 6,False,FSP53,midrib,Tween 20,leaf_spot,3,3,4,AJ16
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,blade,Control,leaf_spot,1,3,1,B17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,blade,Control,leaf_spot,2,3,2,B17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,blade,Control,leaf_spot,3,3,2,B17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Control,leaf_spot,1,3,1,D17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Control,leaf_spot,2,3,1,D17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Control,leaf_spot,3,3,1,D17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,blade,Rubbed,leaf_spot,1,3,5,F17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,blade,Rubbed,leaf_spot,2,3,5,F17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,blade,Rubbed,leaf_spot,3,3,5,F17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Rubbed,leaf_spot,1,3,3,H17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Rubbed,leaf_spot,2,3,3,H17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Rubbed,leaf_spot,3,3,2,H17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,blade,Tween 20,leaf_spot,1,3,5,J17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,blade,Tween 20,leaf_spot,2,3,5,J17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,blade,Tween 20,leaf_spot,3,3,4,J17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,blade,Control,leaf_spot,1,3,2,N17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,blade,Control,leaf_spot,2,3,2,N17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,blade,Control,leaf_spot,3,3,2,N17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Control,leaf_spot,1,3,1,P17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Control,leaf_spot,2,3,2,P17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Control,leaf_spot,3,3,1,P17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,blade,Rubbed,leaf_spot,1,3,1,R17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,blade,Rubbed,leaf_spot,2,3,1,R17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,blade,Rubbed,leaf_spot,3,3,1,R17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,blade,Tween 20,leaf_spot,1,3,2,V17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,blade,Tween 20,leaf_spot,2,3,5,V17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,blade,Tween 20,leaf_spot,3,3,3,V17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Tween 20,leaf_spot,3,3,2,X17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,blade,Control,leaf_spot,1,3,5,Z17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,blade,Control,leaf_spot,2,3,4,Z17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,blade,Control,leaf_spot,3,3,4,Z17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Control,leaf_spot,1,3,2,AB17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Control,leaf_spot,2,3,2,AB17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Control,leaf_spot,3,3,1,AB17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Rubbed,leaf_spot,2,3,3,AF17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Rubbed,leaf_spot,3,3,3,AF17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Tween 20,leaf_spot,1,3,5,AJ17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Tween 20,leaf_spot,3,3,2,AJ17
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,blade,Control,leaf_spot,1,3,5,B18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,blade,Control,leaf_spot,2,3,5,B18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,blade,Control,leaf_spot,3,3,4,B18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Control,leaf_spot,1,3,2,D18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Control,leaf_spot,2,3,2,D18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Control,leaf_spot,3,3,1,D18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,blade,Rubbed,leaf_spot,1,3,5,F18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,blade,Rubbed,leaf_spot,2,3,5,F18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,blade,Rubbed,leaf_spot,3,3,5,F18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Rubbed,leaf_spot,1,3,5,H18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Rubbed,leaf_spot,2,3,5,H18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Rubbed,leaf_spot,3,3,5,H18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,blade,Tween 20,leaf_spot,1,3,5,J18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,blade,Tween 20,leaf_spot,2,3,5,J18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,blade,Tween 20,leaf_spot,3,3,5,J18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Tween 20,leaf_spot,1,3,3,L18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Tween 20,leaf_spot,3,3,3,L18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,blade,Control,leaf_spot,1,3,1,N18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,blade,Control,leaf_spot,2,3,1,N18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,blade,Control,leaf_spot,3,3,1,N18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Control,leaf_spot,1,3,1,P18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Control,leaf_spot,2,3,2,P18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Control,leaf_spot,3,3,1,P18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,blade,Rubbed,leaf_spot,1,3,1,R18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,blade,Rubbed,leaf_spot,2,3,5,R18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,blade,Rubbed,leaf_spot,3,3,1,R18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Rubbed,leaf_spot,3,3,2,T18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,blade,Tween 20,leaf_spot,1,3,1,V18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,blade,Tween 20,leaf_spot,2,3,1,V18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,blade,Tween 20,leaf_spot,3,3,1,V18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Tween 20,leaf_spot,1,3,2,X18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Tween 20,leaf_spot,2,3,3,X18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,blade,Control,leaf_spot,1,3,5,Z18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,blade,Control,leaf_spot,2,3,5,Z18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,blade,Control,leaf_spot,3,3,5,Z18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Control,leaf_spot,1,3,5,AB18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Control,leaf_spot,2,3,4,AB18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Control,leaf_spot,3,3,3,AB18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Rubbed,leaf_spot,2,3,5,AF18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Rubbed,leaf_spot,3,3,5,AF18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Tween 20,leaf_spot,1,3,2,AJ18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Tween 20,leaf_spot,3,3,3,AJ18
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,blade,Control,leaf_spot,1,3,5,B19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,blade,Control,leaf_spot,2,3,5,B19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,blade,Control,leaf_spot,3,3,5,B19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Control,leaf_spot,1,3,2,D19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Control,leaf_spot,2,3,1,D19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Control,leaf_spot,3,3,1,D19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,blade,Rubbed,leaf_spot,1,3,5,F19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,blade,Rubbed,leaf_spot,2,3,5,F19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,blade,Rubbed,leaf_spot,3,3,5,F19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Rubbed,leaf_spot,1,3,4,H19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Rubbed,leaf_spot,2,3,5,H19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Rubbed,leaf_spot,3,3,4,H19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,blade,Tween 20,leaf_spot,1,3,5,J19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,blade,Tween 20,leaf_spot,2,3,3,J19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,blade,Tween 20,leaf_spot,3,3,2,J19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,blade,Control,leaf_spot,1,3,1,N19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,blade,Control,leaf_spot,2,3,3,N19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,blade,Control,leaf_spot,3,3,2,N19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Control,leaf_spot,1,3,2,P19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Control,leaf_spot,2,3,1,P19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Control,leaf_spot,3,3,1,P19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,blade,Rubbed,leaf_spot,1,3,5,R19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,blade,Rubbed,leaf_spot,2,3,3,R19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,blade,Rubbed,leaf_spot,3,3,2,R19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Rubbed,leaf_spot,2,3,2,T19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,blade,Tween 20,leaf_spot,1,3,5,V19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,blade,Tween 20,leaf_spot,2,3,5,V19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,blade,Tween 20,leaf_spot,3,3,2,V19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Tween 20,leaf_spot,3,3,2,X19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,blade,Control,leaf_spot,1,3,5,Z19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,blade,Control,leaf_spot,2,3,5,Z19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,blade,Control,leaf_spot,3,3,5,Z19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Control,leaf_spot,1,3,1,AB19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Control,leaf_spot,2,3,1,AB19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Control,leaf_spot,3,3,3,AB19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Rubbed,leaf_spot,2,3,3,AF19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Tween 20,leaf_spot,2,3,2,AJ19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ19
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,blade,Control,leaf_spot,1,3,5,B20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,blade,Control,leaf_spot,2,3,5,B20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,blade,Control,leaf_spot,3,3,4,B20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Control,leaf_spot,1,3,1,D20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Control,leaf_spot,2,3,2,D20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Control,leaf_spot,3,3,2,D20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,blade,Rubbed,leaf_spot,1,3,5,F20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,blade,Rubbed,leaf_spot,2,3,5,F20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,blade,Rubbed,leaf_spot,3,3,5,F20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Rubbed,leaf_spot,1,3,5,H20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Rubbed,leaf_spot,2,3,5,H20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Rubbed,leaf_spot,3,3,3,H20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,blade,Tween 20,leaf_spot,1,3,5,J20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,blade,Tween 20,leaf_spot,2,3,4,J20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,blade,Tween 20,leaf_spot,3,3,5,J20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Tween 20,leaf_spot,1,3,5,L20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,blade,Control,leaf_spot,1,3,1,N20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,blade,Control,leaf_spot,2,3,1,N20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,blade,Control,leaf_spot,3,3,3,N20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Control,leaf_spot,1,3,1,P20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Control,leaf_spot,2,3,1,P20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Control,leaf_spot,3,3,2,P20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,blade,Rubbed,leaf_spot,1,3,5,R20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,blade,Rubbed,leaf_spot,2,3,5,R20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,blade,Rubbed,leaf_spot,3,3,2,R20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Rubbed,leaf_spot,2,3,2,T20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Rubbed,leaf_spot,3,3,3,T20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,blade,Tween 20,leaf_spot,1,3,1,V20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,blade,Tween 20,leaf_spot,2,3,1,V20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,blade,Tween 20,leaf_spot,3,3,5,V20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,blade,Control,leaf_spot,1,3,5,Z20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,blade,Control,leaf_spot,2,3,5,Z20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,blade,Control,leaf_spot,3,3,3,Z20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Control,leaf_spot,1,3,2,AB20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Control,leaf_spot,2,3,1,AB20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Control,leaf_spot,3,3,1,AB20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,blade,Rubbed,leaf_spot,1,3,2,AD20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,blade,Rubbed,leaf_spot,2,3,3,AD20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,blade,Rubbed,leaf_spot,3,3,2,AD20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Rubbed,leaf_spot,1,3,2,AF20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Rubbed,leaf_spot,2,3,2,AF20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Tween 20,leaf_spot,1,3,2,AJ20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ20
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,blade,Control,leaf_spot,1,3,5,B22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,blade,Control,leaf_spot,2,3,5,B22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,blade,Control,leaf_spot,3,3,5,B22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,midrib,Control,leaf_spot,1,3,4,D22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,midrib,Control,leaf_spot,2,3,4,D22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,midrib,Control,leaf_spot,3,3,2,D22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,midrib,Rubbed,leaf_spot,1,3,3,H22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,midrib,Rubbed,leaf_spot,2,3,4,H22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,midrib,Rubbed,leaf_spot,3,3,5,H22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,blade,Tween 20,leaf_spot,1,3,1,J22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,blade,Tween 20,leaf_spot,3,3,1,J22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,midrib,Tween 20,leaf_spot,2,3,2,L22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,AMP27,midrib,Tween 20,leaf_spot,3,3,2,L22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,blade,Control,leaf_spot,1,3,5,N22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,blade,Control,leaf_spot,2,3,3,N22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,blade,Control,leaf_spot,3,3,5,N22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,midrib,Control,leaf_spot,1,3,1,P22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,midrib,Control,leaf_spot,2,3,1,P22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,midrib,Control,leaf_spot,3,3,1,P22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,1,3,5,R22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,2,3,5,R22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,3,3,5,R22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,blade,Tween 20,leaf_spot,1,3,1,V22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,blade,Tween 20,leaf_spot,2,3,2,V22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,blade,Tween 20,leaf_spot,3,3,3,V22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,blade,Control,leaf_spot,1,3,5,Z22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,blade,Control,leaf_spot,2,3,5,Z22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,blade,Control,leaf_spot,3,3,5,Z22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,blade,Rubbed,leaf_spot,2,3,2,AD22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,blade,Rubbed,leaf_spot,3,3,4,AD22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,midrib,Rubbed,leaf_spot,2,3,3,AF22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,midrib,Rubbed,leaf_spot,3,3,2,AF22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,1,3,5,AJ22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,2,3,5,AJ22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ22
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,blade,Control,leaf_spot,1,3,4,B23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,blade,Control,leaf_spot,2,3,4,B23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,blade,Control,leaf_spot,3,3,5,B23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,midrib,Control,leaf_spot,1,3,2,D23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,midrib,Control,leaf_spot,2,3,2,D23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,midrib,Control,leaf_spot,3,3,5,D23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,midrib,Rubbed,leaf_spot,1,3,4,H23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,midrib,Rubbed,leaf_spot,2,3,4,H23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,midrib,Rubbed,leaf_spot,3,3,5,H23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,midrib,Tween 20,leaf_spot,1,3,5,L23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,AMP27,midrib,Tween 20,leaf_spot,3,3,5,L23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,blade,Control,leaf_spot,1,3,3,N23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,blade,Control,leaf_spot,2,3,2,N23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,blade,Control,leaf_spot,3,3,1,N23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,midrib,Control,leaf_spot,1,3,2,P23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,midrib,Control,leaf_spot,2,3,1,P23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,midrib,Control,leaf_spot,3,3,2,P23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,blade,Rubbed,leaf_spot,1,3,2,R23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,blade,Rubbed,leaf_spot,2,3,5,R23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,blade,Rubbed,leaf_spot,3,3,5,R23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,midrib,Rubbed,leaf_spot,2,3,2,T23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,midrib,Rubbed,leaf_spot,3,3,2,T23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,blade,Tween 20,leaf_spot,1,3,1,V23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,blade,Tween 20,leaf_spot,3,3,2,V23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,midrib,Tween 20,leaf_spot,1,3,2,X23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,blade,Control,leaf_spot,1,3,5,Z23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,blade,Control,leaf_spot,2,3,5,Z23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,blade,Control,leaf_spot,3,3,5,Z23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,midrib,Control,leaf_spot,2,3,2,AB23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,midrib,Rubbed,leaf_spot,1,3,3,AF23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,midrib,Rubbed,leaf_spot,2,3,2,AF23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,midrib,Rubbed,leaf_spot,3,3,3,AF23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,midrib,Tween 20,leaf_spot,1,3,5,AJ23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,midrib,Tween 20,leaf_spot,2,3,5,AJ23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,Plant 2,False,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ23
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,blade,Control,leaf_spot,1,3,3,B24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,blade,Control,leaf_spot,2,3,3,B24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,blade,Control,leaf_spot,3,3,4,B24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,midrib,Control,leaf_spot,1,3,1,D24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,midrib,Control,leaf_spot,2,3,2,D24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,midrib,Control,leaf_spot,3,3,3,D24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,midrib,Rubbed,leaf_spot,1,3,4,H24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,midrib,Rubbed,leaf_spot,2,3,5,H24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,midrib,Rubbed,leaf_spot,3,3,5,H24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,blade,Tween 20,leaf_spot,1,3,2,J24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,blade,Tween 20,leaf_spot,2,3,2,J24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,blade,Tween 20,leaf_spot,3,3,2,J24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,blade,Control,leaf_spot,1,3,4,N24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,blade,Control,leaf_spot,2,3,2,N24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,blade,Control,leaf_spot,3,3,1,N24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,midrib,Control,leaf_spot,1,3,1,P24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,midrib,Control,leaf_spot,2,3,1,P24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,midrib,Control,leaf_spot,3,3,2,P24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,1,3,5,R24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,2,3,4,R24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,3,3,4,R24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,blade,Tween 20,leaf_spot,1,3,1,V24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,blade,Tween 20,leaf_spot,3,3,1,V24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,blade,Control,leaf_spot,1,3,5,Z24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,blade,Control,leaf_spot,2,3,5,Z24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,blade,Control,leaf_spot,3,3,1,Z24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,midrib,Control,leaf_spot,2,3,3,AB24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,midrib,Control,leaf_spot,3,3,4,AB24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,midrib,Rubbed,leaf_spot,1,3,5,AF24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,midrib,Rubbed,leaf_spot,2,3,5,AF24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,midrib,Rubbed,leaf_spot,3,3,5,AF24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,midrib,Tween 20,leaf_spot,1,3,5,AJ24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,midrib,Tween 20,leaf_spot,2,3,5,AJ24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,Plant 3,False,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ24
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,blade,Control,leaf_spot,1,3,5,B25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,blade,Control,leaf_spot,2,3,5,B25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,blade,Control,leaf_spot,3,3,3,B25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,midrib,Control,leaf_spot,1,3,1,D25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,midrib,Control,leaf_spot,2,3,1,D25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,midrib,Control,leaf_spot,3,3,1,D25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,midrib,Rubbed,leaf_spot,1,3,3,H25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,midrib,Rubbed,leaf_spot,2,3,3,H25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,midrib,Rubbed,leaf_spot,3,3,5,H25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,midrib,Tween 20,leaf_spot,1,3,2,L25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,midrib,Tween 20,leaf_spot,2,3,2,L25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,AMP27,midrib,Tween 20,leaf_spot,3,3,5,L25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,blade,Control,leaf_spot,1,3,5,N25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,blade,Control,leaf_spot,2,3,3,N25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,blade,Control,leaf_spot,3,3,4,N25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,midrib,Control,leaf_spot,1,3,1,P25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,midrib,Control,leaf_spot,2,3,1,P25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,midrib,Control,leaf_spot,3,3,1,P25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,blade,Rubbed,leaf_spot,1,3,5,R25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,blade,Rubbed,leaf_spot,2,3,5,R25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,blade,Rubbed,leaf_spot,3,3,4,R25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,midrib,Rubbed,leaf_spot,1,3,2,T25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,midrib,Rubbed,leaf_spot,2,3,2,T25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,blade,Tween 20,leaf_spot,1,3,1,V25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,blade,Tween 20,leaf_spot,2,3,2,V25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,blade,Tween 20,leaf_spot,3,3,1,V25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,midrib,Tween 20,leaf_spot,2,3,2,X25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,blade,Control,leaf_spot,1,3,5,Z25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,blade,Control,leaf_spot,2,3,5,Z25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,blade,Control,leaf_spot,3,3,1,Z25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,midrib,Rubbed,leaf_spot,2,3,3,AF25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,midrib,Rubbed,leaf_spot,3,3,2,AF25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,midrib,Tween 20,leaf_spot,1,3,5,AJ25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,midrib,Tween 20,leaf_spot,2,3,5,AJ25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,Plant 4,False,FSP53,midrib,Tween 20,leaf_spot,3,3,5,AJ25
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,blade,Control,leaf_spot,1,3,5,B26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,blade,Control,leaf_spot,2,3,5,B26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,blade,Control,leaf_spot,3,3,5,B26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,midrib,Control,leaf_spot,1,3,5,D26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,midrib,Control,leaf_spot,2,3,5,D26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,midrib,Control,leaf_spot,3,3,5,D26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,midrib,Rubbed,leaf_spot,1,3,3,H26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,midrib,Rubbed,leaf_spot,2,3,5,H26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,midrib,Rubbed,leaf_spot,3,3,5,H26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,blade,Tween 20,leaf_spot,1,3,4,J26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,midrib,Tween 20,leaf_spot,1,3,2,L26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,AMP27,midrib,Tween 20,leaf_spot,3,3,5,L26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,blade,Control,leaf_spot,1,3,4,N26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,blade,Control,leaf_spot,2,3,4,N26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,blade,Control,leaf_spot,3,3,5,N26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,midrib,Control,leaf_spot,1,3,1,P26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,midrib,Control,leaf_spot,2,3,1,P26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,midrib,Control,leaf_spot,3,3,4,P26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,blade,Rubbed,leaf_spot,1,3,5,R26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,blade,Rubbed,leaf_spot,2,3,5,R26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,blade,Rubbed,leaf_spot,3,3,5,R26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,midrib,Rubbed,leaf_spot,1,3,2,T26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,midrib,Rubbed,leaf_spot,3,3,2,T26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,1,3,5,V26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,2,3,5,V26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,3,3,1,V26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,blade,Control,leaf_spot,1,3,5,Z26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,blade,Control,leaf_spot,2,3,5,Z26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,blade,Control,leaf_spot,3,3,5,Z26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,midrib,Control,leaf_spot,1,3,2,AB26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,midrib,Control,leaf_spot,2,3,4,AB26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,midrib,Control,leaf_spot,3,3,4,AB26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,midrib,Rubbed,leaf_spot,1,3,5,AF26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,midrib,Rubbed,leaf_spot,2,3,5,AF26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,midrib,Rubbed,leaf_spot,3,3,5,AF26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,midrib,Tween 20,leaf_spot,1,3,4,AJ26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,midrib,Tween 20,leaf_spot,2,3,3,AJ26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,Plant 5,False,FSP53,midrib,Tween 20,leaf_spot,3,3,5,AJ26
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,blade,Control,leaf_spot,1,3,5,B27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,blade,Control,leaf_spot,2,3,5,B27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,blade,Control,leaf_spot,3,3,5,B27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,midrib,Control,leaf_spot,1,3,1,D27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,midrib,Control,leaf_spot,2,3,1,D27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,midrib,Control,leaf_spot,3,3,1,D27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,midrib,Rubbed,leaf_spot,1,3,3,H27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,midrib,Rubbed,leaf_spot,3,3,4,H27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,midrib,Tween 20,leaf_spot,1,3,2,L27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,midrib,Tween 20,leaf_spot,2,3,2,L27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,blade,Control,leaf_spot,1,3,2,N27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,blade,Control,leaf_spot,2,3,4,N27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,blade,Control,leaf_spot,3,3,4,N27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,midrib,Control,leaf_spot,1,3,1,P27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,midrib,Control,leaf_spot,2,3,2,P27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,midrib,Control,leaf_spot,3,3,2,P27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,blade,Rubbed,leaf_spot,1,3,4,R27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,blade,Rubbed,leaf_spot,2,3,5,R27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,blade,Rubbed,leaf_spot,3,3,2,R27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,midrib,Rubbed,leaf_spot,2,3,2,T27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,midrib,Rubbed,leaf_spot,3,3,2,T27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,blade,Tween 20,leaf_spot,1,3,2,V27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,blade,Tween 20,leaf_spot,3,3,4,V27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,midrib,Tween 20,leaf_spot,1,3,2,X27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,blade,Control,leaf_spot,1,3,5,Z27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,blade,Control,leaf_spot,2,3,5,Z27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,blade,Control,leaf_spot,3,3,5,Z27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,midrib,Rubbed,leaf_spot,1,3,2,AF27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,midrib,Tween 20,leaf_spot,1,3,5,AJ27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,midrib,Tween 20,leaf_spot,2,3,5,AJ27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,Plant 6,False,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ27
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,blade,Control,leaf_spot,1,3,5,B28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,blade,Control,leaf_spot,2,3,5,B28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,blade,Control,leaf_spot,3,3,5,B28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Control,leaf_spot,1,3,5,D28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Control,leaf_spot,2,3,1,D28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Control,leaf_spot,3,3,1,D28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,blade,Rubbed,leaf_spot,1,3,5,F28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,blade,Rubbed,leaf_spot,2,3,5,F28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,blade,Rubbed,leaf_spot,3,3,2,F28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Rubbed,leaf_spot,1,3,5,H28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Rubbed,leaf_spot,2,3,4,H28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,blade,Tween 20,leaf_spot,1,3,5,J28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,blade,Tween 20,leaf_spot,2,3,5,J28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,blade,Tween 20,leaf_spot,3,3,5,J28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Tween 20,leaf_spot,2,3,5,L28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Tween 20,leaf_spot,3,3,2,L28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,blade,Control,leaf_spot,1,3,1,N28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,blade,Control,leaf_spot,2,3,1,N28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,blade,Control,leaf_spot,3,3,1,N28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Control,leaf_spot,1,3,1,P28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Control,leaf_spot,2,3,1,P28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Control,leaf_spot,3,3,1,P28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,blade,Rubbed,leaf_spot,1,3,1,R28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,blade,Rubbed,leaf_spot,2,3,1,R28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,blade,Rubbed,leaf_spot,3,3,1,R28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,blade,Tween 20,leaf_spot,1,3,1,V28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,blade,Tween 20,leaf_spot,2,3,2,V28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,blade,Tween 20,leaf_spot,3,3,4,V28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,blade,Control,leaf_spot,1,3,2,Z28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,blade,Control,leaf_spot,2,3,1,Z28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,blade,Control,leaf_spot,3,3,5,Z28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Control,leaf_spot,1,3,1,AB28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Control,leaf_spot,2,3,1,AB28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Control,leaf_spot,3,3,5,AB28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Rubbed,leaf_spot,1,3,3,AF28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Rubbed,leaf_spot,2,3,3,AF28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Rubbed,leaf_spot,3,3,5,AF28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Tween 20,leaf_spot,1,3,4,AJ28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ28
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,blade,Control,leaf_spot,1,3,5,B29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,blade,Control,leaf_spot,2,3,5,B29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,blade,Control,leaf_spot,3,3,5,B29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Control,leaf_spot,1,3,5,D29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Control,leaf_spot,2,3,1,D29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Control,leaf_spot,3,3,5,D29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,blade,Rubbed,leaf_spot,1,3,5,F29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,blade,Rubbed,leaf_spot,2,3,5,F29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,blade,Rubbed,leaf_spot,3,3,5,F29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Rubbed,leaf_spot,1,3,5,H29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Rubbed,leaf_spot,2,3,1,H29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Rubbed,leaf_spot,3,3,5,H29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,blade,Tween 20,leaf_spot,1,3,5,J29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,blade,Tween 20,leaf_spot,2,3,5,J29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,blade,Tween 20,leaf_spot,3,3,5,J29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Tween 20,leaf_spot,1,3,3,L29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Tween 20,leaf_spot,2,3,4,L29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Tween 20,leaf_spot,3,3,4,L29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,blade,Control,leaf_spot,1,3,1,N29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,blade,Control,leaf_spot,2,3,1,N29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,blade,Control,leaf_spot,3,3,1,N29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Control,leaf_spot,1,3,1,P29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Control,leaf_spot,2,3,1,P29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Control,leaf_spot,3,3,1,P29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,blade,Rubbed,leaf_spot,1,3,2,R29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,blade,Rubbed,leaf_spot,2,3,2,R29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,blade,Rubbed,leaf_spot,3,3,2,R29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Rubbed,leaf_spot,1,3,2,T29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,blade,Tween 20,leaf_spot,1,3,2,V29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,blade,Tween 20,leaf_spot,2,3,1,V29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,blade,Tween 20,leaf_spot,3,3,1,V29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,blade,Control,leaf_spot,1,3,1,Z29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,blade,Control,leaf_spot,2,3,4,Z29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,blade,Control,leaf_spot,3,3,2,Z29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Control,leaf_spot,1,3,1,AB29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Control,leaf_spot,2,3,1,AB29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Control,leaf_spot,3,3,1,AB29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Rubbed,leaf_spot,1,3,5,AF29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Rubbed,leaf_spot,2,3,5,AF29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Rubbed,leaf_spot,3,3,5,AF29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Tween 20,leaf_spot,1,3,2,AJ29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Tween 20,leaf_spot,3,3,2,AJ29
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,blade,Control,leaf_spot,1,3,5,B30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,blade,Control,leaf_spot,2,3,5,B30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,blade,Control,leaf_spot,3,3,4,B30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Control,leaf_spot,1,3,4,D30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Control,leaf_spot,2,3,3,D30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Control,leaf_spot,3,3,4,D30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,blade,Rubbed,leaf_spot,1,3,5,F30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,blade,Rubbed,leaf_spot,2,3,5,F30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,blade,Rubbed,leaf_spot,3,3,5,F30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Rubbed,leaf_spot,2,3,3,H30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,blade,Tween 20,leaf_spot,1,3,1,J30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,blade,Tween 20,leaf_spot,2,3,5,J30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,blade,Tween 20,leaf_spot,3,3,5,J30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Tween 20,leaf_spot,3,3,2,L30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,blade,Control,leaf_spot,1,3,3,N30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,blade,Control,leaf_spot,2,3,2,N30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,blade,Control,leaf_spot,3,3,2,N30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Control,leaf_spot,1,3,3,P30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Control,leaf_spot,2,3,1,P30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Control,leaf_spot,3,3,1,P30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,blade,Rubbed,leaf_spot,1,3,1,R30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,blade,Rubbed,leaf_spot,2,3,3,R30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,blade,Rubbed,leaf_spot,3,3,1,R30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Rubbed,leaf_spot,1,3,2,T30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Rubbed,leaf_spot,3,3,2,T30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,blade,Tween 20,leaf_spot,1,3,2,V30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,blade,Tween 20,leaf_spot,2,3,2,V30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,blade,Tween 20,leaf_spot,3,3,1,V30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Tween 20,leaf_spot,1,3,2,X30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Tween 20,leaf_spot,2,3,2,X30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,blade,Control,leaf_spot,1,3,5,Z30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,blade,Control,leaf_spot,2,3,4,Z30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,blade,Control,leaf_spot,3,3,5,Z30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Control,leaf_spot,1,3,3,AB30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Control,leaf_spot,2,3,1,AB30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Control,leaf_spot,3,3,1,AB30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Rubbed,leaf_spot,1,3,4,AF30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,blade,Tween 20,leaf_spot,1,3,3,AH30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,blade,Tween 20,leaf_spot,2,3,1,AH30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ30
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,blade,Control,leaf_spot,1,3,5,B31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,blade,Control,leaf_spot,2,3,5,B31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,blade,Control,leaf_spot,3,3,5,B31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Control,leaf_spot,1,3,3,D31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Control,leaf_spot,2,3,4,D31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Control,leaf_spot,3,3,1,D31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,blade,Rubbed,leaf_spot,1,3,5,F31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,blade,Rubbed,leaf_spot,2,3,5,F31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,blade,Rubbed,leaf_spot,3,3,5,F31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Rubbed,leaf_spot,2,3,1,H31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,blade,Tween 20,leaf_spot,1,3,5,J31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,blade,Tween 20,leaf_spot,2,3,5,J31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,blade,Tween 20,leaf_spot,3,3,4,J31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,blade,Control,leaf_spot,1,3,2,N31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,blade,Control,leaf_spot,2,3,2,N31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,blade,Control,leaf_spot,3,3,2,N31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Control,leaf_spot,1,3,2,P31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Control,leaf_spot,2,3,1,P31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Control,leaf_spot,3,3,1,P31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,blade,Rubbed,leaf_spot,1,3,3,R31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,blade,Rubbed,leaf_spot,2,3,3,R31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,blade,Rubbed,leaf_spot,3,3,2,R31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,blade,Tween 20,leaf_spot,1,3,1,V31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,blade,Tween 20,leaf_spot,2,3,1,V31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,blade,Tween 20,leaf_spot,3,3,1,V31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,blade,Control,leaf_spot,1,3,5,Z31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,blade,Control,leaf_spot,2,3,5,Z31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,blade,Control,leaf_spot,3,3,3,Z31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Control,leaf_spot,1,3,2,AB31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Control,leaf_spot,2,3,1,AB31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Control,leaf_spot,3,3,1,AB31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,blade,Tween 20,leaf_spot,2,3,4,AH31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,blade,Tween 20,leaf_spot,3,3,5,AH31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Tween 20,leaf_spot,2,3,2,AJ31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ31
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,blade,Control,leaf_spot,1,3,5,B33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,blade,Control,leaf_spot,2,3,4,B33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,blade,Control,leaf_spot,3,3,1,B33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,midrib,Control,leaf_spot,1,3,2,D33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,midrib,Control,leaf_spot,2,3,1,D33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,midrib,Control,leaf_spot,3,3,1,D33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,blade,Rubbed,leaf_spot,1,3,4,F33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,blade,Rubbed,leaf_spot,2,3,2,F33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,blade,Rubbed,leaf_spot,3,3,2,F33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,blade,Tween 20,leaf_spot,1,3,4,J33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,blade,Tween 20,leaf_spot,2,3,2,J33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,blade,Tween 20,leaf_spot,3,3,2,J33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,midrib,Tween 20,leaf_spot,2,3,2,L33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,AMP27,midrib,Tween 20,leaf_spot,3,3,2,L33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,blade,Control,leaf_spot,1,3,1,N33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,blade,Control,leaf_spot,2,3,1,N33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,blade,Control,leaf_spot,3,3,1,N33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,midrib,Control,leaf_spot,1,3,1,P33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,midrib,Control,leaf_spot,2,3,1,P33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,midrib,Control,leaf_spot,3,3,1,P33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,1,3,1,R33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,2,3,4,R33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,blade,Rubbed,leaf_spot,3,3,4,R33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,blade,Tween 20,leaf_spot,1,3,3,V33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,blade,Tween 20,leaf_spot,3,3,5,V33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP35,midrib,Tween 20,leaf_spot,3,3,2,X33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,blade,Control,leaf_spot,1,3,1,Z33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,blade,Control,leaf_spot,2,3,3,Z33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,blade,Control,leaf_spot,3,3,1,Z33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,1,3,1,AH33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,2,3,1,AH33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,blade,Tween 20,leaf_spot,3,3,4,AH33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,Plant 1,False,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ33
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,blade,Control,leaf_spot,1,3,5,B34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,blade,Control,leaf_spot,2,3,5,B34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,blade,Control,leaf_spot,3,3,3,B34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,midrib,Control,leaf_spot,1,3,2,D34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,midrib,Control,leaf_spot,2,3,1,D34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,midrib,Control,leaf_spot,3,3,2,D34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,midrib,Rubbed,leaf_spot,1,3,4,H34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,midrib,Tween 20,leaf_spot,2,3,2,L34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,blade,Control,leaf_spot,1,3,1,N34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,blade,Control,leaf_spot,2,3,2,N34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,blade,Control,leaf_spot,3,3,1,N34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,midrib,Control,leaf_spot,1,3,2,P34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,midrib,Control,leaf_spot,2,3,1,P34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,midrib,Control,leaf_spot,3,3,1,P34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,blade,Rubbed,leaf_spot,1,3,2,R34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,blade,Rubbed,leaf_spot,2,3,1,R34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,blade,Rubbed,leaf_spot,3,3,5,R34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,blade,Tween 20,leaf_spot,1,3,3,V34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,blade,Tween 20,leaf_spot,3,3,1,V34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,blade,Control,leaf_spot,1,3,1,Z34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,blade,Control,leaf_spot,2,3,1,Z34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,blade,Control,leaf_spot,3,3,1,Z34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,midrib,Rubbed,leaf_spot,2,3,4,AF34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,midrib,Rubbed,leaf_spot,3,3,4,AF34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,blade,Tween 20,leaf_spot,3,3,3,AH34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,midrib,Tween 20,leaf_spot,1,3,4,AJ34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,Plant 2,False,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ34
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,blade,Control,leaf_spot,1,3,1,B35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,blade,Control,leaf_spot,2,3,1,B35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,blade,Control,leaf_spot,3,3,5,B35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,midrib,Control,leaf_spot,1,3,2,D35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,midrib,Control,leaf_spot,2,3,2,D35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,midrib,Control,leaf_spot,3,3,2,D35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,blade,Rubbed,leaf_spot,1,3,3,F35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,midrib,Rubbed,leaf_spot,3,3,2,H35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,blade,Tween 20,leaf_spot,2,3,5,J35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,midrib,Tween 20,leaf_spot,1,3,2,L35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,midrib,Tween 20,leaf_spot,2,3,2,L35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,blade,Control,leaf_spot,1,3,1,N35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,blade,Control,leaf_spot,2,3,1,N35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,blade,Control,leaf_spot,3,3,1,N35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,midrib,Control,leaf_spot,1,3,1,P35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,midrib,Control,leaf_spot,2,3,2,P35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,midrib,Control,leaf_spot,3,3,1,P35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,1,3,1,R35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,2,3,1,R35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,blade,Rubbed,leaf_spot,3,3,1,R35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,blade,Tween 20,leaf_spot,1,3,1,V35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,blade,Tween 20,leaf_spot,3,3,2,V35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,blade,Control,leaf_spot,1,3,1,Z35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,blade,Control,leaf_spot,2,3,1,Z35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,blade,Control,leaf_spot,3,3,1,Z35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,blade,Rubbed,leaf_spot,3,3,1,AD35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,midrib,Rubbed,leaf_spot,1,3,2,AF35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,midrib,Rubbed,leaf_spot,3,3,4,AF35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,blade,Tween 20,leaf_spot,1,3,4,AH35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,blade,Tween 20,leaf_spot,2,3,1,AH35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,blade,Tween 20,leaf_spot,3,3,1,AH35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,Plant 3,False,FSP53,midrib,Tween 20,leaf_spot,3,3,2,AJ35
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,blade,Control,leaf_spot,1,3,2,B36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,blade,Control,leaf_spot,2,3,5,B36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,blade,Control,leaf_spot,3,3,3,B36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,midrib,Control,leaf_spot,1,3,2,D36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,midrib,Control,leaf_spot,2,3,1,D36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,midrib,Control,leaf_spot,3,3,1,D36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,blade,Rubbed,leaf_spot,1,3,3,F36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,midrib,Rubbed,leaf_spot,1,3,2,H36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,midrib,Rubbed,leaf_spot,2,3,3,H36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,blade,Tween 20,leaf_spot,1,3,1,J36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,blade,Tween 20,leaf_spot,2,3,2,J36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,blade,Control,leaf_spot,1,3,2,N36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,blade,Control,leaf_spot,2,3,2,N36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,blade,Control,leaf_spot,3,3,1,N36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,midrib,Control,leaf_spot,1,3,1,P36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,midrib,Control,leaf_spot,2,3,1,P36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,midrib,Control,leaf_spot,3,3,1,P36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,blade,Rubbed,leaf_spot,1,3,3,R36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,blade,Rubbed,leaf_spot,2,3,1,R36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,blade,Rubbed,leaf_spot,3,3,4,R36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,blade,Tween 20,leaf_spot,1,3,5,V36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,blade,Tween 20,leaf_spot,3,3,1,V36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,blade,Control,leaf_spot,1,3,1,Z36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,blade,Control,leaf_spot,2,3,1,Z36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,blade,Control,leaf_spot,3,3,1,Z36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,blade,Rubbed,leaf_spot,1,3,4,AD36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,blade,Rubbed,leaf_spot,3,3,2,AD36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,blade,Tween 20,leaf_spot,1,3,4,AH36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,blade,Tween 20,leaf_spot,2,3,3,AH36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,blade,Tween 20,leaf_spot,3,3,4,AH36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,Plant 4,False,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ36
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,blade,Control,leaf_spot,1,3,5,B37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,blade,Control,leaf_spot,2,3,3,B37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,blade,Control,leaf_spot,3,3,1,B37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,midrib,Control,leaf_spot,1,3,1,D37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,midrib,Control,leaf_spot,2,3,2,D37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,midrib,Control,leaf_spot,3,3,1,D37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,blade,Rubbed,leaf_spot,1,3,4,F37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,blade,Rubbed,leaf_spot,3,3,4,F37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,blade,Tween 20,leaf_spot,1,3,5,J37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,blade,Tween 20,leaf_spot,2,3,1,J37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,midrib,Tween 20,leaf_spot,2,3,2,L37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,blade,Control,leaf_spot,1,3,1,N37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,blade,Control,leaf_spot,2,3,1,N37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,blade,Control,leaf_spot,3,3,1,N37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,midrib,Control,leaf_spot,1,3,1,P37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,midrib,Control,leaf_spot,2,3,1,P37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,midrib,Control,leaf_spot,3,3,1,P37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,blade,Rubbed,leaf_spot,1,3,4,R37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,blade,Rubbed,leaf_spot,2,3,4,R37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,blade,Rubbed,leaf_spot,3,3,4,R37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,midrib,Rubbed,leaf_spot,2,3,2,T37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,1,3,2,V37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,blade,Tween 20,leaf_spot,3,3,1,V37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,1,3,2,X37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP35,midrib,Tween 20,leaf_spot,3,3,2,X37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,blade,Control,leaf_spot,1,3,4,Z37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,blade,Control,leaf_spot,2,3,1,Z37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,blade,Control,leaf_spot,3,3,1,Z37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,midrib,Control,leaf_spot,1,3,2,AB37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,midrib,Control,leaf_spot,2,3,2,AB37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,blade,Rubbed,leaf_spot,1,3,4,AD37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,blade,Rubbed,leaf_spot,3,3,4,AD37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,blade,Tween 20,leaf_spot,1,3,2,AH37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,blade,Tween 20,leaf_spot,2,3,1,AH37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,blade,Tween 20,leaf_spot,3,3,4,AH37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,Plant 5,False,FSP53,midrib,Tween 20,leaf_spot,3,3,2,AJ37
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,blade,Control,leaf_spot,1,3,2,B38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,blade,Control,leaf_spot,2,3,3,B38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,blade,Control,leaf_spot,3,3,5,B38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,midrib,Control,leaf_spot,1,3,1,D38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,midrib,Control,leaf_spot,2,3,1,D38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,midrib,Control,leaf_spot,3,3,1,D38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,blade,Rubbed,leaf_spot,1,3,5,F38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,blade,Rubbed,leaf_spot,2,3,5,F38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,blade,Rubbed,leaf_spot,3,3,5,F38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,midrib,Rubbed,leaf_spot,1,3,3,H38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,midrib,Rubbed,leaf_spot,3,3,2,H38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,blade,Tween 20,leaf_spot,1,3,1,J38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,blade,Tween 20,leaf_spot,2,3,1,J38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,blade,Tween 20,leaf_spot,3,3,5,J38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,AMP27,midrib,Tween 20,leaf_spot,3,3,2,L38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,blade,Control,leaf_spot,1,3,1,N38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,blade,Control,leaf_spot,2,3,1,N38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,blade,Control,leaf_spot,3,3,3,N38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,midrib,Control,leaf_spot,1,3,1,P38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,midrib,Control,leaf_spot,2,3,1,P38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,midrib,Control,leaf_spot,3,3,1,P38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,blade,Rubbed,leaf_spot,1,3,1,R38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,blade,Rubbed,leaf_spot,2,3,1,R38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,blade,Rubbed,leaf_spot,3,3,1,R38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,blade,Tween 20,leaf_spot,1,3,1,V38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,blade,Tween 20,leaf_spot,2,3,1,V38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,blade,Tween 20,leaf_spot,3,3,1,V38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,blade,Control,leaf_spot,1,3,4,Z38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,blade,Control,leaf_spot,2,3,4,Z38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,blade,Control,leaf_spot,3,3,4,Z38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,midrib,Control,leaf_spot,1,3,1,AB38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,midrib,Control,leaf_spot,2,3,1,AB38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,midrib,Control,leaf_spot,3,3,1,AB38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,blade,Tween 20,leaf_spot,1,3,1,AH38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,blade,Tween 20,leaf_spot,2,3,1,AH38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,blade,Tween 20,leaf_spot,3,3,1,AH38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,Plant 6,False,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ38
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,blade,Control,leaf_spot,1,3,1,B39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,blade,Control,leaf_spot,2,3,1,B39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,blade,Control,leaf_spot,3,3,1,B39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Control,leaf_spot,1,3,1,D39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Control,leaf_spot,2,3,1,D39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Control,leaf_spot,3,3,1,D39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,blade,Rubbed,leaf_spot,1,3,2,F39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,blade,Rubbed,leaf_spot,2,3,2,F39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,blade,Rubbed,leaf_spot,3,3,1,F39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Rubbed,leaf_spot,1,3,2,H39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,blade,Tween 20,leaf_spot,1,3,1,J39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,blade,Tween 20,leaf_spot,2,3,3,J39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,blade,Tween 20,leaf_spot,3,3,1,J39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,blade,Control,leaf_spot,1,3,2,N39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,blade,Control,leaf_spot,2,3,1,N39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,blade,Control,leaf_spot,3,3,1,N39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Control,leaf_spot,1,3,1,P39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Control,leaf_spot,2,3,1,P39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Control,leaf_spot,3,3,1,P39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,blade,Rubbed,leaf_spot,1,3,2,R39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,blade,Rubbed,leaf_spot,2,3,2,R39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,blade,Rubbed,leaf_spot,3,3,2,R39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Rubbed,leaf_spot,1,3,3,T39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Rubbed,leaf_spot,2,3,2,T39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Rubbed,leaf_spot,3,3,3,T39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,blade,Tween 20,leaf_spot,1,3,1,V39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,blade,Tween 20,leaf_spot,2,3,1,V39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,blade,Tween 20,leaf_spot,3,3,1,V39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,blade,Control,leaf_spot,1,3,1,Z39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,blade,Control,leaf_spot,2,3,3,Z39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,blade,Control,leaf_spot,3,3,1,Z39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Control,leaf_spot,1,3,1,AB39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Control,leaf_spot,2,3,1,AB39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Control,leaf_spot,3,3,1,AB39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,blade,Rubbed,leaf_spot,1,3,1,AD39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,blade,Rubbed,leaf_spot,2,3,1,AD39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,blade,Rubbed,leaf_spot,3,3,2,AD39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Rubbed,leaf_spot,1,3,2,AF39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Rubbed,leaf_spot,3,3,2,AF39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,blade,Tween 20,leaf_spot,1,3,5,AH39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,blade,Tween 20,leaf_spot,2,3,1,AH39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,blade,Tween 20,leaf_spot,3,3,1,AH39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Tween 20,leaf_spot,1,3,5,AJ39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,Plant 7 (1),True,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ39
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,blade,Control,leaf_spot,1,3,1,B40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,blade,Control,leaf_spot,2,3,1,B40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,blade,Control,leaf_spot,3,3,1,B40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Control,leaf_spot,1,3,1,D40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Control,leaf_spot,2,3,1,D40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Control,leaf_spot,3,3,1,D40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,blade,Rubbed,leaf_spot,1,3,3,F40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,blade,Rubbed,leaf_spot,2,3,5,F40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,blade,Rubbed,leaf_spot,3,3,5,F40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Rubbed,leaf_spot,1,3,2,H40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Rubbed,leaf_spot,2,3,2,H40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,blade,Tween 20,leaf_spot,1,3,5,J40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,blade,Tween 20,leaf_spot,2,3,1,J40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,blade,Tween 20,leaf_spot,3,3,2,J40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,blade,Control,leaf_spot,1,3,1,N40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,blade,Control,leaf_spot,2,3,1,N40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,blade,Control,leaf_spot,3,3,1,N40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Control,leaf_spot,1,3,1,P40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Control,leaf_spot,2,3,1,P40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Control,leaf_spot,3,3,1,P40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,blade,Rubbed,leaf_spot,1,3,2,R40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,blade,Rubbed,leaf_spot,2,3,3,R40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,blade,Rubbed,leaf_spot,3,3,5,R40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Rubbed,leaf_spot,1,3,2,T40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Rubbed,leaf_spot,3,3,3,T40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,blade,Tween 20,leaf_spot,1,3,1,V40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,blade,Tween 20,leaf_spot,2,3,2,V40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,blade,Tween 20,leaf_spot,3,3,2,V40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Tween 20,leaf_spot,2,3,2,X40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,blade,Control,leaf_spot,1,3,5,Z40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,blade,Control,leaf_spot,2,3,1,Z40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,blade,Control,leaf_spot,3,3,2,Z40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Control,leaf_spot,1,3,1,AB40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Control,leaf_spot,2,3,1,AB40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Control,leaf_spot,3,3,1,AB40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Rubbed,leaf_spot,3,3,5,AF40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,blade,Tween 20,leaf_spot,1,3,1,AH40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,blade,Tween 20,leaf_spot,2,3,1,AH40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,blade,Tween 20,leaf_spot,3,3,2,AH40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Tween 20,leaf_spot,1,3,2,AJ40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Tween 20,leaf_spot,2,3,2,AJ40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,Plant 8 (2),True,FSP53,midrib,Tween 20,leaf_spot,3,3,2,AJ40
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,blade,Control,leaf_spot,1,3,5,B41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,blade,Control,leaf_spot,2,3,1,B41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,blade,Control,leaf_spot,3,3,1,B41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Control,leaf_spot,1,3,1,D41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Control,leaf_spot,2,3,1,D41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Control,leaf_spot,3,3,1,D41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,blade,Rubbed,leaf_spot,1,3,5,F41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,blade,Rubbed,leaf_spot,2,3,5,F41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,blade,Rubbed,leaf_spot,3,3,5,F41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Rubbed,leaf_spot,1,3,1,H41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Rubbed,leaf_spot,2,3,1,H41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Rubbed,leaf_spot,3,3,1,H41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,blade,Tween 20,leaf_spot,1,3,4,J41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,blade,Tween 20,leaf_spot,2,3,1,J41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,blade,Tween 20,leaf_spot,3,3,5,J41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Tween 20,leaf_spot,2,3,2,L41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,AMP27,midrib,Tween 20,leaf_spot,3,3,2,L41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,blade,Control,leaf_spot,1,3,1,N41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,blade,Control,leaf_spot,2,3,1,N41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,blade,Control,leaf_spot,3,3,3,N41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Control,leaf_spot,1,3,1,P41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Control,leaf_spot,2,3,1,P41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Control,leaf_spot,3,3,1,P41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,blade,Rubbed,leaf_spot,1,3,2,R41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,blade,Rubbed,leaf_spot,2,3,3,R41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,blade,Rubbed,leaf_spot,3,3,2,R41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Rubbed,leaf_spot,2,3,2,T41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Rubbed,leaf_spot,3,3,3,T41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,blade,Tween 20,leaf_spot,1,3,1,V41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,blade,Tween 20,leaf_spot,2,3,2,V41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,blade,Tween 20,leaf_spot,3,3,3,V41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Tween 20,leaf_spot,1,3,2,X41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,blade,Control,leaf_spot,1,3,4,Z41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,blade,Control,leaf_spot,2,3,1,Z41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,blade,Control,leaf_spot,3,3,5,Z41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Control,leaf_spot,1,3,1,AB41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Control,leaf_spot,2,3,2,AB41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Control,leaf_spot,3,3,2,AB41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,blade,Rubbed,leaf_spot,1,3,5,AD41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,blade,Rubbed,leaf_spot,2,3,5,AD41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,blade,Rubbed,leaf_spot,3,3,5,AD41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Rubbed,leaf_spot,1,3,2,AF41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Rubbed,leaf_spot,2,3,1,AF41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,blade,Tween 20,leaf_spot,1,3,1,AH41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,blade,Tween 20,leaf_spot,2,3,5,AH41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,blade,Tween 20,leaf_spot,3,3,4,AH41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Tween 20,leaf_spot,1,3,1,AJ41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,Plant 9 (3),True,FSP53,midrib,Tween 20,leaf_spot,3,3,2,AJ41
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,blade,Control,leaf_spot,1,3,1,B42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,blade,Control,leaf_spot,2,3,1,B42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,blade,Control,leaf_spot,3,3,3,B42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Control,leaf_spot,1,3,1,D42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Control,leaf_spot,2,3,1,D42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Control,leaf_spot,3,3,1,D42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,blade,Rubbed,leaf_spot,1,3,5,F42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,blade,Rubbed,leaf_spot,2,3,5,F42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,blade,Rubbed,leaf_spot,3,3,5,F42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Rubbed,leaf_spot,1,3,3,H42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Rubbed,leaf_spot,2,3,3,H42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Rubbed,leaf_spot,3,3,2,H42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,blade,Tween 20,leaf_spot,1,3,4,J42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,blade,Tween 20,leaf_spot,2,3,5,J42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,blade,Tween 20,leaf_spot,3,3,1,J42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Tween 20,leaf_spot,1,3,1,L42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Tween 20,leaf_spot,2,3,1,L42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,AMP27,midrib,Tween 20,leaf_spot,3,3,1,L42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,blade,Control,leaf_spot,1,3,2,N42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,blade,Control,leaf_spot,2,3,2,N42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,blade,Control,leaf_spot,3,3,1,N42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Control,leaf_spot,1,3,1,P42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Control,leaf_spot,2,3,1,P42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Control,leaf_spot,3,3,1,P42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,blade,Rubbed,leaf_spot,1,3,1,R42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,blade,Rubbed,leaf_spot,2,3,2,R42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,blade,Rubbed,leaf_spot,3,3,1,R42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Rubbed,leaf_spot,1,3,1,T42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Rubbed,leaf_spot,2,3,1,T42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Rubbed,leaf_spot,3,3,1,T42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,blade,Tween 20,leaf_spot,1,3,1,V42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,blade,Tween 20,leaf_spot,2,3,1,V42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,blade,Tween 20,leaf_spot,3,3,1,V42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Tween 20,leaf_spot,1,3,1,X42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Tween 20,leaf_spot,2,3,1,X42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP35,midrib,Tween 20,leaf_spot,3,3,1,X42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,blade,Control,leaf_spot,1,3,4,Z42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,blade,Control,leaf_spot,2,3,5,Z42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,blade,Control,leaf_spot,3,3,1,Z42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Control,leaf_spot,1,3,1,AB42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Control,leaf_spot,2,3,1,AB42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Control,leaf_spot,3,3,1,AB42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,blade,Rubbed,leaf_spot,1,3,1,AD42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,blade,Rubbed,leaf_spot,2,3,1,AD42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,blade,Rubbed,leaf_spot,3,3,1,AD42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Rubbed,leaf_spot,1,3,1,AF42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Rubbed,leaf_spot,2,3,2,AF42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Rubbed,leaf_spot,3,3,1,AF42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,blade,Tween 20,leaf_spot,1,3,1,AH42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,blade,Tween 20,leaf_spot,2,3,1,AH42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,blade,Tween 20,leaf_spot,3,3,1,AH42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Tween 20,leaf_spot,1,3,2,AJ42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Tween 20,leaf_spot,2,3,1,AJ42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,Plant 10 (4),True,FSP53,midrib,Tween 20,leaf_spot,3,3,1,AJ42

@@ -1,0 +1,15 @@
+n_clusters,delta_auc,delta_auc_ci_lo,delta_auc_ci_hi,delta_auc_boot_p,delta_brier,delta_brier_ci_lo,delta_brier_ci_hi,delta_brier_boot_p,protocol,baseline_a,challenger_b
+113,0.0325,-0.037,0.1229,0.362,-0.0086,-0.0185,-0.001,0.016,Spatial_5Fold_EcoregionGrouped,Parametric_Binomial_GLM,Calibrated_HistGradientBoosting
+113,0.0158,-0.0496,0.1056,0.632,-0.0071,-0.0167,-0.001,0.014,Spatial_5Fold_EcoregionGrouped,Ordinal_CLM_ProportionalOdds,Calibrated_HistGradientBoosting
+113,0.0365,-0.0037,0.0896,0.072,-0.0045,-0.0115,0.002,0.181,Spatial_5Fold_EcoregionGrouped,Parametric_Binomial_GLM,Calibrated_ExtraTrees
+113,0.0199,-0.0165,0.074,0.298,-0.0031,-0.0097,0.0019,0.24,Spatial_5Fold_EcoregionGrouped,Ordinal_CLM_ProportionalOdds,Calibrated_ExtraTrees
+113,0.0227,-0.045,0.11,0.502,-0.0044,-0.0129,0.0027,0.251,Spatial_5Fold_EcoregionGrouped,Parametric_Binomial_GLM,Calibrated_RandomForest
+113,0.0121,-0.0619,0.1052,0.736,-0.007,-0.0142,-0.0008,0.022,Spatial_5Fold_EcoregionGrouped,Parametric_Binomial_GLM,Stacking_Ensemble
+113,-0.0045,-0.0786,0.0916,0.999,-0.0056,-0.0126,-0.0006,0.026,Spatial_5Fold_EcoregionGrouped,Ordinal_CLM_ProportionalOdds,Stacking_Ensemble
+1894,0.0001,-0.0161,0.017,1.0,-0.0084,-0.0123,-0.0048,0.0,Temporal_Holdout_2015to2019,Parametric_Binomial_GLM,Calibrated_HistGradientBoosting
+1894,0.0258,0.0087,0.0432,0.003,-0.013,-0.0168,-0.0096,0.0,Temporal_Holdout_2015to2019,Ordinal_CLM_ProportionalOdds,Calibrated_HistGradientBoosting
+1894,0.0084,-0.005,0.0227,0.243,-0.007,-0.0098,-0.0044,0.0,Temporal_Holdout_2015to2019,Parametric_Binomial_GLM,Calibrated_ExtraTrees
+1894,0.0342,0.0187,0.0492,0.0,-0.0116,-0.0147,-0.0086,0.0,Temporal_Holdout_2015to2019,Ordinal_CLM_ProportionalOdds,Calibrated_ExtraTrees
+1894,0.0041,-0.0126,0.0214,0.624,-0.0079,-0.0111,-0.0046,0.0,Temporal_Holdout_2015to2019,Parametric_Binomial_GLM,Calibrated_RandomForest
+1894,-0.0041,-0.0215,0.0152,0.652,-0.0048,-0.009,-0.0008,0.017,Temporal_Holdout_2015to2019,Parametric_Binomial_GLM,Stacking_Ensemble
+1894,0.0217,0.0037,0.0413,0.017,-0.0094,-0.0132,-0.006,0.0,Temporal_Holdout_2015to2019,Ordinal_CLM_ProportionalOdds,Stacking_Ensemble

@@ -1,0 +1,28 @@
+Bootstrap: docker
+From: python:3.11-slim-bookworm
+
+%labels
+    Author Ezekiel Ahn et al.
+    Description Linux/HPC container recipe for Probabilistic Risk Barrier (B_k = -ln P_severe) pipeline
+
+%environment
+    export PYTHONDONTWRITEBYTECODE=1
+    export PYTHONUNBUFFERED=1
+    export MPLBACKEND=Agg
+    export LC_ALL=C.UTF-8
+
+%files
+    requirements.txt /opt/probabilistic-barrier/requirements.txt
+    src /opt/probabilistic-barrier/src
+    protocol /opt/probabilistic-barrier/protocol
+    data_clean /opt/probabilistic-barrier/data_clean
+    tests /opt/probabilistic-barrier/tests
+
+%post
+    mkdir -p /opt/probabilistic-barrier/outputs
+    pip install --no-cache-dir --upgrade pip
+    pip install --no-cache-dir -r /opt/probabilistic-barrier/requirements.txt
+
+%runscript
+    cd /opt/probabilistic-barrier
+    exec python -B src/run_all.py "$@"

@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.yml text eol=lf
+*.cff text eol=lf
+*.def text eol=lf
+Dockerfile text eol=lf
+protocol/*.json -text -eol
+*.png binary
+*.pdf binary
+*.xlsx binary

@@ -1,0 +1,7 @@
+protocol,outer_fold,outer_group_col,inner_group_col,outer_group_overlap,inner_group_overlap,outer_train_n,outer_test_n,temporal_test_pct_rows_at_train_sites
+Spatial_5Fold_EcoregionGrouped,0,Ecoregion_Name,Ecoregion_Name,0,0,18578,4615,
+Spatial_5Fold_EcoregionGrouped,1,Ecoregion_Name,Ecoregion_Name,0,0,18547,4646,
+Spatial_5Fold_EcoregionGrouped,2,Ecoregion_Name,Ecoregion_Name,0,0,18560,4633,
+Spatial_5Fold_EcoregionGrouped,3,Ecoregion_Name,Ecoregion_Name,0,0,18446,4747,
+Spatial_5Fold_EcoregionGrouped,4,Ecoregion_Name,Ecoregion_Name,0,0,18641,4552,
+Temporal_Holdout_2015to2019,0,Date_Year(<=2014_vs_2015-2019),Site_ID,0,0,19101,4092,44.09

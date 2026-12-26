@@ -1,0 +1,1009 @@
+host,host_type,plant_uid,plant_round_uid,plant_num,in_plant1to5,isolate,round,obs_unit,leaf_num,leaf_part,spot_index,score_raw_10,score,source_ledger,reused_from_surface,excel_cell
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D5
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,1.0,Tip,1,4.0,4.0,Young and old leaves.xlsx,False,E5
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F5
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H5
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I5
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J5
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L5
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,1.0,Base,1,7.0,5.0,Young and old leaves.xlsx,False,M5
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N5
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D6
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,2.0,Tip,1,6.0,5.0,Young and old leaves.xlsx,False,E6
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,2.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,F6
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H6
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,2.0,Middle,1,7.0,5.0,Young and old leaves.xlsx,False,I6
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J6
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L6
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M6
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,2.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,N6
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D7
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E7
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F7
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H7
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I7
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J7
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L7
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,3.0,Base,1,5.0,5.0,Young and old leaves.xlsx,False,M7
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N7
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D8
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,4.0,Tip,1,4.0,4.0,Young and old leaves.xlsx,False,E8
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F8
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H8
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I8
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,4.0,Middle,1,4.0,4.0,Young and old leaves.xlsx,False,J8
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L8
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M8
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N8
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D9
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,5.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,E9
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F9
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H9
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,5.0,Middle,1,8.0,5.0,Young and old leaves.xlsx,False,I9
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J9
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,AMP27,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L9
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP35,1,leaf_segment,5.0,Base,1,4.0,4.0,Young and old leaves.xlsx,False,M9
+SH1152,Perennial,SH1152__P01,SH1152__R1_P01,1,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N9
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D11
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E11
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F11
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H11
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I11
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J11
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L11
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M11
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N11
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D12
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,2.0,Tip,1,4.0,4.0,Young and old leaves.xlsx,False,E12
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F12
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H12
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I12
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J12
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L12
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,2.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M12
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N12
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D13
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E13
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F13
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H13
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,3.0,Middle,1,5.0,5.0,Young and old leaves.xlsx,False,I13
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J13
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L13
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,3.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M13
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,3.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N13
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D14
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E14
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F14
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H14
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,4.0,Middle,1,5.0,5.0,Young and old leaves.xlsx,False,I14
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,4.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,J14
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L14
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M14
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N14
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D15
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,5.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,E15
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F15
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H15
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,5.0,Middle,1,4.0,4.0,Young and old leaves.xlsx,False,I15
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J15
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,AMP27,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L15
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP35,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M15
+SH1152,Perennial,SH1152__P02,SH1152__R1_P02,2,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N15
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D17
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,1.0,Tip,1,4.0,4.0,Young and old leaves.xlsx,False,E17
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F17
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,1.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H17
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,1.0,Middle,1,4.0,4.0,Young and old leaves.xlsx,False,I17
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J17
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L17
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M17
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N17
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D18
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E18
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F18
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,2.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H18
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,2.0,Middle,1,5.0,5.0,Young and old leaves.xlsx,False,I18
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J18
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L18
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M18
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N18
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D19
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E19
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F19
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H19
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I19
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J19
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,3.0,Base,1,4.0,4.0,Young and old leaves.xlsx,False,L19
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,3.0,Base,1,5.0,5.0,Young and old leaves.xlsx,False,M19
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,3.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N19
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D20
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E20
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F20
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H20
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I20
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J20
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L20
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M20
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N20
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D21
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E21
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F21
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H21
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I21
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J21
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,AMP27,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L21
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP35,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M21
+SH1152,Perennial,SH1152__P03,SH1152__R1_P03,3,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N21
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D23
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E23
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F23
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,1.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H23
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I23
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J23
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L23
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M23
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N23
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D24
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,2.0,Tip,1,4.0,4.0,Young and old leaves.xlsx,False,E24
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,2.0,Tip,1,4.0,4.0,Young and old leaves.xlsx,False,F24
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,2.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H24
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I24
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J24
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L24
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,2.0,Base,1,5.0,5.0,Young and old leaves.xlsx,False,M24
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,2.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N24
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D25
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E25
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F25
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H25
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,3.0,Middle,1,4.0,4.0,Young and old leaves.xlsx,False,I25
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J25
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,3.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L25
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M25
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,3.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N25
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D26
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E26
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F26
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H26
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,4.0,Middle,1,4.0,4.0,Young and old leaves.xlsx,False,I26
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J26
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L26
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M26
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N26
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D27
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E27
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F27
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H27
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I27
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J27
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,AMP27,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L27
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP35,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M27
+SH1152,Perennial,SH1152__P04,SH1152__R1_P04,4,True,FSP53,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N27
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D29
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,1.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,E29
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F29
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H29
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,1.0,Middle,1,5.0,5.0,Young and old leaves.xlsx,False,I29
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,1.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J29
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L29
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M29
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N29
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,2.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D30
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E30
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F30
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,2.0,Middle,1,5.0,5.0,Young and old leaves.xlsx,False,H30
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,2.0,Middle,1,7.0,5.0,Young and old leaves.xlsx,False,I30
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J30
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,2.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L30
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M30
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,2.0,Base,1,4.0,4.0,Young and old leaves.xlsx,False,N30
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D31
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E31
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F31
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H31
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I31
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J31
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L31
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M31
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N31
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D32
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E32
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F32
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H32
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I32
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J32
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L32
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M32
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N32
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D33
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E33
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,5.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,F33
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H33
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I33
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J33
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,AMP27,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L33
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP35,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M33
+SH1152,Perennial,SH1152__P05,SH1152__R1_P05,5,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N33
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D36
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,1.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,E36
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F36
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H36
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,1.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I36
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J36
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L36
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M36
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N36
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,2.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D37
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,2.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,E37
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,2.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F37
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H37
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I37
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J37
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L37
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,2.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M37
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N37
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D38
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E38
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F38
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H38
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I38
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J38
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L38
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,3.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M38
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N38
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D39
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E39
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F39
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H39
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I39
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J39
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L39
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M39
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N39
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D40
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,5.0,Tip,1,4.0,4.0,Young and old leaves.xlsx,False,E40
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F40
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H40
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I40
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J40
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,AMP27,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L40
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP35,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M40
+PI609251,Annual,PI609251__P01,PI609251__R1_P01,1,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N40
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D42
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E42
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F42
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,1.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H42
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I42
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J42
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L42
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M42
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N42
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D43
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,2.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,E43
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,2.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F43
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H43
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,2.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I43
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J43
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,2.0,Base,1,4.0,4.0,Young and old leaves.xlsx,False,L43
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,2.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M43
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N43
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D44
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E44
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F44
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H44
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I44
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J44
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L44
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M44
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N44
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D45
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E45
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F45
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H45
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,4.0,Middle,1,4.0,4.0,Young and old leaves.xlsx,False,I45
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J45
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L45
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,4.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M45
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N45
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D46
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E46
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F46
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H46
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I46
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J46
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,AMP27,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L46
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP35,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M46
+PI609251,Annual,PI609251__P02,PI609251__R1_P02,2,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N46
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D48
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E48
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F48
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H48
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I48
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,1.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,J48
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L48
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M48
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N48
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D49
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E49
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F49
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H49
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,2.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I49
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J49
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L49
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M49
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N49
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D50
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E50
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F50
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H50
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I50
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J50
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L50
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,3.0,Base,1,4.0,4.0,Young and old leaves.xlsx,False,M50
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N50
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D51
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,4.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,E51
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F51
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H51
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,4.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I51
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J51
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L51
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,4.0,Base,1,4.0,4.0,Young and old leaves.xlsx,False,M51
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N51
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D52
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E52
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F52
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H52
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I52
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J52
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,AMP27,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L52
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP35,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M52
+PI609251,Annual,PI609251__P03,PI609251__R1_P03,3,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N52
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D54
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E54
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F54
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H54
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,1.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I54
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J54
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L54
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M54
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,1.0,Base,1,5.0,5.0,Young and old leaves.xlsx,False,N54
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D55
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E55
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F55
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H55
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,2.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I55
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J55
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L55
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M55
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N55
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D56
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E56
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F56
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H56
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I56
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J56
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L56
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,3.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M56
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N56
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D57
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,4.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,E57
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F57
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H57
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I57
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J57
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L57
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M57
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N57
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D58
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,5.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,E58
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F58
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H58
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I58
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J58
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,AMP27,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L58
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP35,1,leaf_segment,5.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M58
+PI609251,Annual,PI609251__P04,PI609251__R1_P04,4,True,FSP53,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N58
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D60
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E60
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F60
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H60
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,1.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I60
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J60
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L60
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,1.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M60
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N60
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,2.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D61
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,2.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E61
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F61
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H61
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I61
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J61
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L61
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,2.0,Base,1,5.0,5.0,Young and old leaves.xlsx,False,M61
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N61
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D62
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E62
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F62
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H62
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,3.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,I62
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J62
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,3.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L62
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M62
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N62
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D63
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E63
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F63
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H63
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I63
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J63
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L63
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M63
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N63
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D64
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E64
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F64
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H64
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I64
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J64
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,AMP27,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L64
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP35,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M64
+PI609251,Annual,PI609251__P05,PI609251__R1_P05,5,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N64
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,1.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D67
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E67
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,1.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,F67
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,1.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H67
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,1.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I67
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J67
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,1.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L67
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M67
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N67
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,2.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D68
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,2.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E68
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F68
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,2.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H68
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,2.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I68
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J68
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,2.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L68
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,2.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M68
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N68
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,3.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D69
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E69
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F69
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,3.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H69
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I69
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J69
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,3.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L69
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M69
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N69
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,4.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D70
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E70
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,4.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,F70
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,4.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H70
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I70
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J70
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,4.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L70
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M70
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N70
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,5.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D71
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,5.0,Tip,1,4.0,4.0,Young and old leaves.xlsx,False,E71
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F71
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,5.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H71
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I71
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J71
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,AMP27,1,leaf_segment,5.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L71
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP35,1,leaf_segment,5.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M71
+BTx623,Annual,BTx623__P01,BTx623__R1_P01,1,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N71
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D73
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E73
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F73
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,1.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H73
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I73
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J73
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L73
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,1.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M73
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N73
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D74
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E74
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F74
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,2.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H74
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,2.0,Middle,1,5.0,5.0,Young and old leaves.xlsx,False,I74
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J74
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L74
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M74
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N74
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D75
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E75
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F75
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H75
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,3.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I75
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J75
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,3.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L75
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M75
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,3.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N75
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D76
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E76
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,4.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,F76
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H76
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I76
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,4.0,Middle,1,4.0,4.0,Young and old leaves.xlsx,False,J76
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L76
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M76
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N76
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D77
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E77
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F77
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H77
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I77
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J77
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,AMP27,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L77
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP35,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M77
+BTx623,Annual,BTx623__P02,BTx623__R1_P02,2,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N77
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,1.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,D79
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E79
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F79
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H79
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,1.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I79
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J79
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,1.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,L79
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,1.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M79
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N79
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,2.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D80
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E80
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F80
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H80
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,2.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I80
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,2.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J80
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L80
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M80
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,2.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N80
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D81
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E81
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F81
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H81
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I81
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J81
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L81
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M81
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N81
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D82
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E82
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F82
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H82
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I82
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J82
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L82
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M82
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,4.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,N82
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D83
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E83
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F83
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,5.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H83
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,5.0,Middle,1,4.0,4.0,Young and old leaves.xlsx,False,I83
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J83
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,AMP27,1,leaf_segment,5.0,Base,1,4.0,4.0,Young and old leaves.xlsx,False,L83
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP35,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M83
+BTx623,Annual,BTx623__P03,BTx623__R1_P03,3,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N83
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D85
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E85
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F85
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H85
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,1.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I85
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J85
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L85
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M85
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N85
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D86
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,2.0,Tip,1,4.0,4.0,Young and old leaves.xlsx,False,E86
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F86
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,2.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H86
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I86
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J86
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L86
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M86
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N86
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D87
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E87
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F87
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H87
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I87
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J87
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L87
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M87
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N87
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D88
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E88
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F88
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H88
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I88
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J88
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L88
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,4.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M88
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N88
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,5.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,D89
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E89
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,5.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,F89
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H89
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I89
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J89
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,AMP27,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L89
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP35,1,leaf_segment,5.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M89
+BTx623,Annual,BTx623__P04,BTx623__R1_P04,4,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N89
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D91
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E91
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F91
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H91
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,1.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I91
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,1.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J91
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L91
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M91
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N91
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,2.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,D92
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E92
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,2.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,F92
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H92
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,2.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I92
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J92
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,2.0,Base,1,4.0,4.0,Young and old leaves.xlsx,False,L92
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M92
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N92
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D93
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E93
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F93
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H93
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,3.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I93
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J93
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,3.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L93
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,3.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M93
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N93
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,4.0,Tip,1,8.0,5.0,Young and old leaves.xlsx,False,D94
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E94
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F94
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,H94
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I94
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J94
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,4.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,L94
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,4.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M94
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N94
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D95
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E95
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F95
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H95
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I95
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J95
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,AMP27,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,L95
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP35,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M95
+BTx623,Annual,BTx623__P05,BTx623__R1_P05,5,True,FSP53,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N95
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,1.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,D98
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E98
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F98
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,1.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H98
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,1.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I98
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J98
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,1.0,Base,1,9.0,5.0,Young and old leaves.xlsx,False,L98
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M98
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N98
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,2.0,Tip,1,4.0,4.0,Young and old leaves.xlsx,False,D99
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E99
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,2.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,F99
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,2.0,Middle,1,4.0,4.0,Young and old leaves.xlsx,False,H99
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,2.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I99
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,2.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,J99
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,2.0,Base,1,4.0,4.0,Young and old leaves.xlsx,False,L99
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M99
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,2.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,N99
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,3.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,D100
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E100
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F100
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,H100
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,3.0,Middle,1,4.0,4.0,Young and old leaves.xlsx,False,I100
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J100
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,3.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L100
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M100
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N100
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,4.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,D101
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E101
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F101
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,4.0,Middle,1,4.0,4.0,Young and old leaves.xlsx,False,H101
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I101
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,4.0,Middle,1,6.0,5.0,Young and old leaves.xlsx,False,J101
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,4.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L101
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,4.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M101
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N101
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,5.0,Tip,1,7.0,5.0,Young and old leaves.xlsx,False,D102
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E102
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F102
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,5.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H102
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I102
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J102
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,AMP27,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,L102
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP35,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M102
+TAM428,Annual,TAM428__P01,TAM428__R1_P01,1,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N102
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,1.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D104
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E104
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,1.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F104
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,1.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H104
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I104
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J104
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,1.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L104
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M104
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,1.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,N104
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,2.0,Tip,1,4.0,4.0,Young and old leaves.xlsx,False,D105
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,2.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E105
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,2.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F105
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,2.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H105
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,2.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I105
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,2.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,J105
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,2.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L105
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M105
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,2.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,N105
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,3.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D106
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E106
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F106
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,3.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H106
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,3.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I106
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J106
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,3.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,L106
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M106
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N106
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,4.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D107
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E107
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F107
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,4.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H107
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I107
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J107
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,4.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L107
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,4.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M107
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N107
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,5.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D108
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E108
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,5.0,Tip,1,4.0,4.0,Young and old leaves.xlsx,False,F108
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,5.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H108
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I108
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J108
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,AMP27,1,leaf_segment,5.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L108
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP35,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M108
+TAM428,Annual,TAM428__P02,TAM428__R1_P02,2,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N108
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,1.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,D110
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E110
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,1.0,Tip,1,6.0,5.0,Young and old leaves.xlsx,False,F110
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,1.0,Middle,1,4.0,4.0,Young and old leaves.xlsx,False,H110
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,1.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I110
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J110
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,1.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L110
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M110
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N110
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,2.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D111
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,2.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,E111
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,2.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,F111
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,2.0,Middle,1,5.0,5.0,Young and old leaves.xlsx,False,H111
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,2.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I111
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J111
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,2.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L111
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,2.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M111
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,2.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N111
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,3.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,D112
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E112
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F112
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,3.0,Middle,1,5.0,5.0,Young and old leaves.xlsx,False,H112
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,3.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I112
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J112
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,3.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L112
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,3.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M112
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N112
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,4.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D113
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E113
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,4.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F113
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,4.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H113
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I113
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,4.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,J113
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,4.0,Base,1,4.0,4.0,Young and old leaves.xlsx,False,L113
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M113
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N113
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,5.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D114
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E114
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F114
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,5.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H114
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,5.0,Middle,1,5.0,5.0,Young and old leaves.xlsx,False,I114
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,5.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J114
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,AMP27,1,leaf_segment,5.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L114
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP35,1,leaf_segment,5.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M114
+TAM428,Annual,TAM428__P03,TAM428__R1_P03,3,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N114
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,D116
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E116
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F116
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,1.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H116
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I116
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J116
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,1.0,Base,1,5.0,5.0,Young and old leaves.xlsx,False,L116
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M116
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,1.0,Base,1,4.0,4.0,Young and old leaves.xlsx,False,N116
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,2.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D117
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,2.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,E117
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F117
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,2.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H117
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,2.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I117
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J117
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,2.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L117
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,2.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M117
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,2.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,N117
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,3.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D118
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E118
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F118
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,3.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H118
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I118
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J118
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,3.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L118
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,3.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M118
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,3.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,N118
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,4.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D119
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,4.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,E119
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,4.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,F119
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,4.0,Middle,1,8.0,5.0,Young and old leaves.xlsx,False,H119
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,4.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I119
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,J119
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,4.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L119
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M119
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,4.0,Base,1,5.0,5.0,Young and old leaves.xlsx,False,N119
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,5.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D120
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,E120
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,5.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,F120
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,5.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H120
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,5.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I120
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J120
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,AMP27,1,leaf_segment,5.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L120
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP35,1,leaf_segment,5.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M120
+TAM428,Annual,TAM428__P04,TAM428__R1_P04,4,True,FSP53,1,leaf_segment,5.0,Base,1,4.0,4.0,Young and old leaves.xlsx,False,N120
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,1.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D122
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,1.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,E122
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,1.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F122
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,1.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H122
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I122
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,1.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J122
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,1.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L122
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,1.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M122
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,1.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N122
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,2.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D123
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E123
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,2.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F123
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,2.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H123
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,2.0,Middle,1,3.0,3.0,Young and old leaves.xlsx,False,I123
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,2.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J123
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,2.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L123
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,2.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,M123
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,2.0,Base,1,1.0,1.0,Young and old leaves.xlsx,False,N123
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,3.0,Tip,1,1.0,1.0,Young and old leaves.xlsx,False,D124
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,E124
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,3.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F124
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,3.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H124
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I124
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,3.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J124
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,3.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,L124
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,3.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M124
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,3.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,N124
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,4.0,Tip,1,8.0,5.0,Young and old leaves.xlsx,False,D125
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,4.0,Tip,1,3.0,3.0,Young and old leaves.xlsx,False,E125
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,4.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F125
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,4.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H125
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,4.0,Middle,1,1.0,1.0,Young and old leaves.xlsx,False,I125
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,4.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J125
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,4.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,L125
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,M125
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,4.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N125
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,5.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,D126
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,5.0,Tip,1,10.0,5.0,Young and old leaves.xlsx,False,E126
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,5.0,Tip,1,2.0,2.0,Young and old leaves.xlsx,False,F126
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,5.0,Middle,1,10.0,5.0,Young and old leaves.xlsx,False,H126
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,I126
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,5.0,Middle,1,2.0,2.0,Young and old leaves.xlsx,False,J126
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,AMP27,1,leaf_segment,5.0,Base,1,10.0,5.0,Young and old leaves.xlsx,False,L126
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP35,1,leaf_segment,5.0,Base,1,3.0,3.0,Young and old leaves.xlsx,False,M126
+TAM428,Annual,TAM428__P05,TAM428__R1_P05,5,True,FSP53,1,leaf_segment,5.0,Base,1,2.0,2.0,Young and old leaves.xlsx,False,N126
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,3.0,3.0,Three treatments.xlsx,True,C4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.333333,1.333333,Three treatments.xlsx,True,O4
+SH1152,Perennial,SH1152__P01,SH1152__R2_P01,1,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,3.0,3.0,Three treatments.xlsx,True,AA4
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,2.0,2.0,Three treatments.xlsx,True,C5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.333333,1.333333,Three treatments.xlsx,True,O5
+SH1152,Perennial,SH1152__P02,SH1152__R2_P02,2,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,1.333333,1.333333,Three treatments.xlsx,True,AA5
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,2.0,2.0,Three treatments.xlsx,True,C6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.333333,1.333333,Three treatments.xlsx,True,O6
+SH1152,Perennial,SH1152__P03,SH1152__R2_P03,3,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,AA6
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,O7
+SH1152,Perennial,SH1152__P04,SH1152__R2_P04,4,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,4.666667,4.666667,Three treatments.xlsx,True,AA7
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,4.666667,4.666667,Three treatments.xlsx,True,C8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,2.333333,2.333333,Three treatments.xlsx,True,O8
+SH1152,Perennial,SH1152__P05,SH1152__R2_P05,5,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,4.333333,4.333333,Three treatments.xlsx,True,AA8
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,2.0,2.0,Three treatments.xlsx,True,C9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.666667,1.666667,Three treatments.xlsx,True,O9
+SH1152,Perennial,SH1152__P06,SH1152__R2_P06,6,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,2.0,2.0,Three treatments.xlsx,True,AA9
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,3.666667,3.666667,Three treatments.xlsx,True,C11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,3.0,3.0,Three treatments.xlsx,True,O11
+PI609251,Annual,PI609251__P01,PI609251__R2_P01,1,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,AA11
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,O12
+PI609251,Annual,PI609251__P02,PI609251__R2_P02,2,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,AA12
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,O13
+PI609251,Annual,PI609251__P03,PI609251__R2_P03,3,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,AA13
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,O14
+PI609251,Annual,PI609251__P04,PI609251__R2_P04,4,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,AA14
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,O15
+PI609251,Annual,PI609251__P05,PI609251__R2_P05,5,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,AA15
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,O16
+PI609251,Annual,PI609251__P06,PI609251__R2_P06,6,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,AA16
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,1.666667,1.666667,Three treatments.xlsx,True,C17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,2.0,2.0,Three treatments.xlsx,True,O17
+PI609251,Annual,PI609251__P07,PI609251__R2_P07,7,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,4.333333,4.333333,Three treatments.xlsx,True,AA17
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,4.666667,4.666667,Three treatments.xlsx,True,C18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,O18
+PI609251,Annual,PI609251__P08,PI609251__R2_P08,8,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,AA18
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,2.0,2.0,Three treatments.xlsx,True,O19
+PI609251,Annual,PI609251__P09,PI609251__R2_P09,9,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,AA19
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,4.666667,4.666667,Three treatments.xlsx,True,C20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.666667,1.666667,Three treatments.xlsx,True,O20
+PI609251,Annual,PI609251__P10,PI609251__R2_P10,10,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,4.333333,4.333333,Three treatments.xlsx,True,AA20
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,4.333333,4.333333,Three treatments.xlsx,True,O22
+BTx623,Annual,BTx623__P01,BTx623__R2_P01,1,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,AA22
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,4.333333,4.333333,Three treatments.xlsx,True,C23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,2.0,2.0,Three treatments.xlsx,True,O23
+BTx623,Annual,BTx623__P02,BTx623__R2_P02,2,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,AA23
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,3.333333,3.333333,Three treatments.xlsx,True,C24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,2.333333,2.333333,Three treatments.xlsx,True,O24
+BTx623,Annual,BTx623__P03,BTx623__R2_P03,3,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,3.666667,3.666667,Three treatments.xlsx,True,AA24
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,4.333333,4.333333,Three treatments.xlsx,True,C25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,4.0,4.0,Three treatments.xlsx,True,O25
+BTx623,Annual,BTx623__P04,BTx623__R2_P04,4,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,3.666667,3.666667,Three treatments.xlsx,True,AA25
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,4.333333,4.333333,Three treatments.xlsx,True,O26
+BTx623,Annual,BTx623__P05,BTx623__R2_P05,5,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,AA26
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,3.333333,3.333333,Three treatments.xlsx,True,O27
+BTx623,Annual,BTx623__P06,BTx623__R2_P06,6,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,AA27
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,O28
+BTx623,Annual,BTx623__P07,BTx623__R2_P07,7,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,2.666667,2.666667,Three treatments.xlsx,True,AA28
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,O29
+BTx623,Annual,BTx623__P08,BTx623__R2_P08,8,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,2.333333,2.333333,Three treatments.xlsx,True,AA29
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,4.666667,4.666667,Three treatments.xlsx,True,C30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,2.333333,2.333333,Three treatments.xlsx,True,O30
+BTx623,Annual,BTx623__P09,BTx623__R2_P09,9,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,4.666667,4.666667,Three treatments.xlsx,True,AA30
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,5.0,5.0,Three treatments.xlsx,True,C31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,2.0,2.0,Three treatments.xlsx,True,O31
+BTx623,Annual,BTx623__P10,BTx623__R2_P10,10,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,4.333333,4.333333,Three treatments.xlsx,True,AA31
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,3.333333,3.333333,Three treatments.xlsx,True,C33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,O33
+TAM428,Annual,TAM428__P01,TAM428__R2_P01,1,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,1.666667,1.666667,Three treatments.xlsx,True,AA33
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,4.333333,4.333333,Three treatments.xlsx,True,C34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.333333,1.333333,Three treatments.xlsx,True,O34
+TAM428,Annual,TAM428__P02,TAM428__R2_P02,2,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,AA34
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,2.333333,2.333333,Three treatments.xlsx,True,C35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,O35
+TAM428,Annual,TAM428__P03,TAM428__R2_P03,3,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,AA35
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,3.333333,3.333333,Three treatments.xlsx,True,C36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.666667,1.666667,Three treatments.xlsx,True,O36
+TAM428,Annual,TAM428__P04,TAM428__R2_P04,4,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,AA36
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,True,AMP27,2,plant_3spot_mean,,blade_control_mean,1,3.0,3.0,Three treatments.xlsx,True,C37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,True,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,O37
+TAM428,Annual,TAM428__P05,TAM428__R2_P05,5,True,FSP53,2,plant_3spot_mean,,blade_control_mean,1,2.0,2.0,Three treatments.xlsx,True,AA37
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,3.333333,3.333333,Three treatments.xlsx,True,C38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.666667,1.666667,Three treatments.xlsx,True,O38
+TAM428,Annual,TAM428__P06,TAM428__R2_P06,6,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,4.0,4.0,Three treatments.xlsx,True,AA38
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,C39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.333333,1.333333,Three treatments.xlsx,True,O39
+TAM428,Annual,TAM428__P07,TAM428__R2_P07,7,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,1.666667,1.666667,Three treatments.xlsx,True,AA39
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,C40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.0,1.0,Three treatments.xlsx,True,O40
+TAM428,Annual,TAM428__P08,TAM428__R2_P08,8,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,2.666667,2.666667,Three treatments.xlsx,True,AA40
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,2.333333,2.333333,Three treatments.xlsx,True,C41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.666667,1.666667,Three treatments.xlsx,True,O41
+TAM428,Annual,TAM428__P09,TAM428__R2_P09,9,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,3.333333,3.333333,Three treatments.xlsx,True,AA41
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,False,AMP27,2,plant_3spot_mean,,blade_control_mean,1,1.666667,1.666667,Three treatments.xlsx,True,C42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,False,FSP35,2,plant_3spot_mean,,blade_control_mean,1,1.666667,1.666667,Three treatments.xlsx,True,O42
+TAM428,Annual,TAM428__P10,TAM428__R2_P10,10,False,FSP53,2,plant_3spot_mean,,blade_control_mean,1,3.333333,3.333333,Three treatments.xlsx,True,AA42

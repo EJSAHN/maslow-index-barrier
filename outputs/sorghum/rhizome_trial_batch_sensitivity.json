@@ -1,0 +1,39 @@
+{
+  "n_jg_obs": 648,
+  "n_acc_iso_trial_clusters": 108,
+  "firth_with_trial": {
+    "tissue_Rhizome": {
+      "beta": -1.2806,
+      "se": 0.3977,
+      "p": 0.001281
+    },
+    "trial_2": {
+      "beta": 0.3491,
+      "se": 0.4627,
+      "p": 0.450601
+    },
+    "trial_3": {
+      "beta": 0.4522,
+      "se": 0.4576,
+      "p": 0.323042
+    }
+  },
+  "acc_iso_trial_cluster_bootstrap": {
+    "cluster_col": "acc_iso_trial",
+    "n_a": 324,
+    "k_a": 27,
+    "P_a": 0.084615,
+    "B_a": 2.469639,
+    "n_b": 324,
+    "k_b": 10,
+    "P_b": 0.032308,
+    "B_b": 3.43245,
+    "Delta_B": 0.962811,
+    "Delta_B_ci_lo": 0.367725,
+    "Delta_B_ci_hi": 1.94591,
+    "Risk_Ratio_b_over_a": 0.3818,
+    "boot_p_two_sided": 0.0,
+    "n_clusters": 108,
+    "n_valid_boots": 2000
+  }
+}

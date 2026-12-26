@@ -1,0 +1,3 @@
+all_grp,threshold_k,cluster_col,n_obs,n_clusters,k_severe,P_raw,P_jef,P_ci_lo,P_ci_hi,B_jef,B_ci_lo,B_ci_hi,cluster_CP_B_lower_if_zero,ci_status,S_bar,S_bar_ci_lo,S_bar_ci_hi
+GS6_all_clones,3,accession,78,26,54,0.692308,0.689873,0.537975,0.85443,0.371247,0.15732,0.619944,,cluster_bootstrap_ok,2.910256,2.679167,3.153846
+GS6_all_clones,4,accession,78,26,16,0.205128,0.208861,0.120253,0.322785,1.566087,1.130769,2.118156,,cluster_bootstrap_ok,2.910256,2.653846,3.153846

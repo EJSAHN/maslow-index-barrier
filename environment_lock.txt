@@ -1,0 +1,11 @@
+# Exact Python scientific stack versions used to produce the verified reference outputs
+# Python 3.10.19
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.2
+statsmodels==0.14.6
+scikit-learn==1.7.2
+matplotlib==3.10.8
+openpyxl==3.1.5
+joblib==1.5.3
+threadpoolctl==3.6.0

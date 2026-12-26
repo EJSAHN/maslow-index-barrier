@@ -1,0 +1,7 @@
+tissue,surface_treatment,spot_n,spot_k,spot_P,spot_B,plant_mean_corr_n,plant_mean_corr_k,plant_mean_corr_P,plant_mean_corr_B,plant_mean_rec_n,plant_mean_rec_k,plant_mean_rec_P,plant_mean_rec_B,bias_P_mean_minus_spot,bias_B_mean_minus_spot
+blade,Control,324,164,0.5062,0.6809,108,47,0.4358,0.8306,108,47,0.4358,0.8306,-0.0704,0.1497
+blade,Rubbed,326,220,0.6743,0.3941,108,68,0.6284,0.4645,108,69,0.6376,0.45,-0.0459,0.0705
+blade,Tween 20,326,181,0.555,0.5887,108,51,0.4725,0.7498,108,51,0.4725,0.7498,-0.0826,0.1611
+midrib,Control,324,53,0.1646,1.8041,108,10,0.0963,2.34,108,10,0.0963,2.34,-0.0683,0.5358
+midrib,Rubbed,326,74,0.2278,1.4792,108,20,0.1881,1.6709,108,20,0.1881,1.6709,-0.0398,0.1918
+midrib,Tween 20,326,59,0.182,1.704,108,10,0.0963,2.34,108,10,0.0963,2.34,-0.0856,0.636

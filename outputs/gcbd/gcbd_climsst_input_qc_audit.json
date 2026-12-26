@@ -1,0 +1,33 @@
+{
+  "variable": "ClimSST",
+  "anomalous_value_K": 262.15,
+  "anomalous_value_C": -11.0,
+  "n_primary_rows": 23193,
+  "n_anomalous_rows": 4167,
+  "pct_anomalous_rows": 17.9666,
+  "n_anomalous_sites": 1611,
+  "n_mixed_sites": 0,
+  "n_anomalous_ecoregions": 77,
+  "n_anomalous_data_sources": 8,
+  "next_smallest_value_K": 283.2,
+  "upstream_origin_status": "undetermined_in_official_GCBD_csv_do_not_assert_official_fill_code",
+  "primary_feature_policy": "exclude_ClimSST_from_primary_models_retain_all_23193_rows_preserve_with_ClimSST_sensitivity",
+  "primary_numeric_predictors": [
+    "TSA_DHW",
+    "SSTA_DHW",
+    "TSA",
+    "SSTA",
+    "Temperature_Kelvin",
+    "Temperature_Mean",
+    "Temperature_Kelvin_Standard_Deviation",
+    "TSA_Frequency",
+    "SSTA_Frequency",
+    "Depth_m",
+    "Distance_to_Shore",
+    "Turbidity",
+    "Cyclone_Frequency",
+    "Windspeed"
+  ],
+  "primary_n_numeric": 14,
+  "primary_n_encoded_features": 17
+}

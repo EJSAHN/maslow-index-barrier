@@ -1,0 +1,45 @@
+{
+  "input_sha256": {
+    "Three treatments.xlsx": "0e7aa7cf6b465a0e08c4e6b2a26e3441aef7213d8ffdb713e99cd11309ea1e2b",
+    "Young and old leaves.xlsx": "09e072b5fb93159138f2367afc365a2dba0049cf0a4d723f4a84a1f3cf765a5a",
+    "Rhizome-AMP20.xlsx": "8cec8bac25a598c403c6ecd00fe26da26bb414d8ccebb0b4e9fb1c2b50faefca",
+    "Rhizome-AMP27.xlsx": "eff9763eb573c5c33bea322a1000e63ead17954111eb069876d157db81f21f22",
+    "Rhizome-AMP77.xlsx": "3b3ef6c7e22480b89043e3cba8148a3d2ee039ead4b9a2022f947947d653e14b",
+    "Rhizome-FSP53.xlsx": "8b6012c5932a5f4b172de4709f52a0a4ea5b992c8b00068d966d6ecfedd650d7",
+    "MATURE.csv": "6cf305e070389bba901c0bbbd1db51eec694566d913e3b098854eccb55bb3de2",
+    "global_bleaching_environmental.csv": "78cc014b1e7887f26f4c44a40d4d9213212f3c6217541c6a1b69e723b61bfacb"
+  },
+  "sorghum_accounting": {
+    "total_analysis_rows": 3974,
+    "unique_source_ratings": 3650,
+    "reused_control_blade_spots_in_regrowth_r2": 324,
+    "round1_unit": "individual leaf-segment ratings (4 hosts x 5 plants x 3 isolates x 5 leaves x 3 parts)",
+    "round2_unit": "individual leaf-spot ratings (Control leaf blades reused from surface assay)"
+  },
+  "gcbd_lineage": {
+    "raw_rows_total": 41361,
+    "valid_complete_rows_pre_dedup": 34390,
+    "substrate_duplicates_collapsed": 11179,
+    "conflicting_sample_ids_excluded": [
+      10290453,
+      10290456,
+      10290623,
+      10290626,
+      10290630,
+      10290633,
+      10323635,
+      10330547
+    ],
+    "n_conflicting_sample_ids": 8,
+    "primary_unique_surveys": 23193,
+    "primary_unique_sites": 11043,
+    "primary_named_ecoregions": 113,
+    "primary_oceans": 5,
+    "primary_year_min": 1983,
+    "primary_year_max": 2019,
+    "primary_zero_bleaching_pct": 39.5162,
+    "primary_gt30_prevalence_pct": 17.3673,
+    "primary_gt50_prevalence_pct": 9.6495,
+    "sensitivity_mean_surveys": 23201
+  }
+}

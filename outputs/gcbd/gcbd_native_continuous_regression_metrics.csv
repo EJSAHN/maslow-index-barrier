@@ -1,0 +1,5 @@
+protocol,model,r2,rmse_pct,mae_pct
+Spatial_5Fold_EcoregionGrouped,Native_Continuous_HGBR,0.1299,21.4435,13.3016
+Spatial_5Fold_EcoregionGrouped,Native_Continuous_RF,0.164,21.0187,13.6587
+Temporal_Holdout_2015to2019,Native_Continuous_HGBR,0.332,16.1618,8.8184
+Temporal_Holdout_2015to2019,Native_Continuous_RF,0.3343,16.1342,9.6266

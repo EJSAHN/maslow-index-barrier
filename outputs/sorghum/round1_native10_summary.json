@@ -1,0 +1,10 @@
+{
+  "n_round1": 900,
+  "n_gt5_total": 81,
+  "n_eq10_total": 69,
+  "S_ge4_exact_match_all_900": true,
+  "CLM10_vs_CLM5_Pge4_pearson_r": 0.999719,
+  "CLM10_vs_CLM5_Pge4_max_abs_diff": 0.016442,
+  "CLM10_AIC": 2367.0,
+  "CLM5_AIC": 2176.31
+}

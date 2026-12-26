@@ -1,37 +1,33 @@
 cff-version: 1.2.0
-message: "If you use this software or data, please cite the associated manuscript."
-title: "Maslow Barrier: Ordinal disease scores to probabilistic barriers"
+title: "From ordinal disease scores to probabilistic risk barriers: a model-agnostic framework for ecological risk assessment"
+version: "2.0.0"
+message: "If you use this software or workflow, please cite the accompanying manuscript and software release."
+type: software
 authors:
-  - family-names: "Ahn"
-    given-names: "Ezekiel"
-  - family-names: "Lim"
-    given-names: "Seunghyun"
-  - family-names: "Baek"
-    given-names: "Insuck"
-  - family-names: "Kim"
-    given-names: "Moon S."
-  - family-names: "Meinhardt"
-    given-names: "Lyndel W."
+  - family-names: Ahn
+    given-names: Ezekiel
+    affiliation: "USDA-ARS Sustainable Perennial Crops Laboratory, Beltsville, MD, USA"
+    email: ezekiel.ahn@usda.gov
+  - family-names: Lim
+    given-names: Seunghyun
+    affiliation: "USDA-ARS Sustainable Perennial Crops Laboratory, Beltsville, MD, USA"
+  - family-names: Baek
+    given-names: Insuck
+    affiliation: "USDA-ARS Environmental Microbial and Food Safety Laboratory, Beltsville, MD, USA"
+  - family-names: Kim
+    given-names: Moon S.
+    affiliation: "USDA-ARS Environmental Microbial and Food Safety Laboratory, Beltsville, MD, USA"
+  - family-names: Meinhardt
+    given-names: Lyndel W.
+    affiliation: "USDA-ARS Sustainable Perennial Crops Laboratory, Beltsville, MD, USA"
 repository-code: "https://github.com/EJSAHN/maslow-index-barrier"
-license: "CC0-1.0"
+license: MIT
 keywords:
-  - plant pathology
   - ecological informatics
   - ordinal data
-  - probabilistic modeling
-preferred-citation:
-  type: article
-  title: "From ordinal disease scores to probabilistic barriers: a reusable metric for resilience and defense allocation"
-  authors:
-    - family-names: "Ahn"
-      given-names: "Ezekiel"
-    - family-names: "Lim"
-      given-names: "Seunghyun"
-    - family-names: "Baek"
-      given-names: "Insuck"
-    - family-names: "Kim"
-      given-names: "Moon S."
-    - family-names: "Meinhardt"
-      given-names: "Lyndel W."
-  year: 2026
-  status: "manuscript under revision"
+  - probabilistic risk barrier
+  - surprisal
+  - machine learning ensembles
+  - calibration
+  - plant pathology
+  - coral bleaching

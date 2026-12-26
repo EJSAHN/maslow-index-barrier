@@ -1,17 +1,13 @@
-name: maslowbarrier
+name: probabilistic-barrier
 channels:
   - conda-forge
-  - defaults
 dependencies:
   - python=3.11
-  - pip
-  - numpy
-  - pandas
-  - scipy
-  - statsmodels
-  - matplotlib
-  - openpyxl
-  - pip:
-    - scikit-learn
-    - joblib
-    - threadpoolctl
+  - numpy>=2.0
+  - pandas>=2.2
+  - scipy>=1.14
+  - statsmodels>=0.14
+  - scikit-learn>=1.5
+  - matplotlib>=3.9
+  - openpyxl>=3.1
+  - pytest>=8.0
