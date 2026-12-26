@@ -61,8 +61,8 @@ python -B src/run_all.py --stage test
 
 ### Option 2: Docker (Linux / Cloud)
 ```bash
-docker build -t probabilistic-barrier:v2.0.0 .
-docker run --rm -v "$(pwd)/outputs:/opt/probabilistic-barrier/outputs" probabilistic-barrier:v2.0.0 --stage all
+docker build -t probabilistic-barrier:v2.0.1 .
+docker run --rm -v "$(pwd)/outputs:/opt/probabilistic-barrier/outputs" probabilistic-barrier:v2.0.1 --stage all
 ```
 
 ### Option 3: Apptainer / Singularity (HPC Clusters)

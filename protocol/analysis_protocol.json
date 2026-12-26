@@ -1,6 +1,6 @@
 {
-  "protocol_version": "2.0.0",
-  "frozen_date": "2026-12-25",
+  "protocol_version": "2.0.1",
+  "frozen_date": "2026-12-26",
   "random_seed": 2026,
   "bootstrap_replicates": 2000,
   "confidence_level": 0.95,
