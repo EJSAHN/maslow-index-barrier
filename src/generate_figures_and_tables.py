@@ -461,7 +461,7 @@ def make_fig6():
         ax1.text(v2 + 0.005, i + h / 2, f"{v2:.3f}", va="center", fontsize=7.0, color=C_DARK)
     ax1.set_yticks(y); ax1.set_yticklabels([lbl for _, lbl in m_order], fontsize=7.4)
     ax1.set_xlim(0.55, 0.96); ax1.set_ylim(-0.65, len(m_order) + 0.80)
-    ax1.set_xlabel("OOF ROC-AUC (>30% bleaching)", fontsize=7.8)
+    ax1.set_xlabel("ROC-AUC (>30% bleaching)", fontsize=7.8)
     ax1.set_title(rf"GCBD benchmark ($\it{{n}}$ = {n_gcbd:,})", fontsize=8.4)
     ax1.grid(axis="x", linestyle=":", alpha=0.55)
     ax1.legend(loc="upper center", ncol=1, fontsize=7.1, frameon=True, facecolor="white", edgecolor="#E0E0E0")
