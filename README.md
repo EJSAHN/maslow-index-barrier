@@ -61,8 +61,8 @@ python -B src/run_all.py --stage test
 
 ### Option 2: Docker (Linux / Cloud)
 ```bash
-docker build -t probabilistic-barrier:v2.0.1 .
-docker run --rm -v "$(pwd)/outputs:/opt/probabilistic-barrier/outputs" probabilistic-barrier:v2.0.1 --stage all
+docker build -t probabilistic-barrier:v2.0.2 .
+docker run --rm -v "$(pwd)/outputs:/opt/probabilistic-barrier/outputs" probabilistic-barrier:v2.0.2 --stage all
 ```
 
 ### Option 3: Apptainer / Singularity (HPC Clusters)
@@ -74,6 +74,11 @@ apptainer run --bind "$(pwd)/outputs:/opt/probabilistic-barrier/outputs" probabi
 
 ## External Dataset Attribution
 Case Study 2 uses the open-access **Global Coral-Bleaching Database (GCBD, 1980–2020)** compiled by van Woesik & Kratochwill (2022, *Scientific Data* 9:20, DOI: `10.1038/s41597-022-01121-y`), archived at BCO-DMO Dataset 773466 (DOI: `10.26008/1912/bco-dmo.773466.2`, License: CC-BY 4.0). Deduplicating exact `Sample_ID` Reef_Check substrate rows (11,179 collapsed), excluding 3 unresolved `'nd'` ecoregion rows, and isolating 8 conflicting `Sample_ID`s yields 23,193 unambiguous unique reef surveys (11,043 sites, 113 named ecoregions, 1983–2019).
+
+The analysis uses the database-supplied `Percent_Bleaching` variable. Depending on the source, values include direct percentage estimates, means of reported ranges, and site-level summaries derived from transect observations or bleaching codes. These supplied values retain the measurement conventions of the contributing datasets, as described in the GCBD publication and accompanying BCO-DMO documentation.
+
+## v2.0.2 Correction
+The GS6 `k=4` label in Table 1 and Supplementary Data S1 is corrected from `upper-canopy spread` to `spread beyond the basal leaves`. The generating script uses the corrected label. This release also clarifies the provenance of the supplied GCBD bleaching variable. Observations, thresholds, counts, probability and barrier estimates, confidence intervals, model-fitting code, and figure files are unchanged. The frozen analysis protocol remains version 2.0.1.
 
 ## License
 MIT License. See `LICENSE` for details.

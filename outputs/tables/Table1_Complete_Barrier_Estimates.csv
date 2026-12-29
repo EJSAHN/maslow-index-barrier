@@ -17,4 +17,4 @@ Defense Layer,Condition,n (clusters),Severe count (m),P_severe (95% CI),B_k nats
 "Organ depth (4 isolates, k=4)",Johnsongrass — Rhizome,324 (36 acc×iso),10,0.032 (0.008–0.066),3.43 (2.72–4.87),1.19
 "Organ depth (4 isolates, k=4)",Sorghum — Leaf,72 (8 acc×iso),9,0.130 (0.021–0.281),2.04 (1.27–3.88),1.82
 "Mature stage GS6 (whole-plant, k=3)",Johnsongrass — 26 clones pooled (acervuli onset),78 (26 clones),54,0.690 (0.538–0.854),0.37 (0.16–0.62),2.91
-"Mature stage GS6 (whole-plant, k=4)",Johnsongrass — 26 clones pooled (upper-canopy spread),78 (26 clones),16,0.209 (0.120–0.323),1.57 (1.13–2.12),2.91
+"Mature stage GS6 (whole-plant, k=4)",Johnsongrass — 26 clones pooled (spread beyond the basal leaves),78 (26 clones),16,0.209 (0.120–0.323),1.57 (1.13–2.12),2.91

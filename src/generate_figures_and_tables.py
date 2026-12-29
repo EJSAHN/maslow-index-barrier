@@ -1,5 +1,5 @@
 """
-Unified Publication-Grade Figure, Main Table, and Supplementary Data S1 Generator (v2.0.1).
+Unified Publication-Grade Figure, Main Table, and Supplementary Data S1 Generator (v2.0.2).
 
 Reads exclusively from outputs/sorghum/ and outputs/gcbd/ (single source of truth).
 Generates:
@@ -756,7 +756,7 @@ def build_main_tables_and_S1():
     })
     t1_rows.append({
         "Defense Layer": "Mature stage GS6 (whole-plant, k=4)",
-        "Condition": "Johnsongrass — 26 clones pooled (upper-canopy spread)",
+        "Condition": "Johnsongrass — 26 clones pooled (spread beyond the basal leaves)",
         "n (clusters)": f"{int(gs6p4['n_obs'])} ({int(gs6p4['n_clusters'])} clones)",
         "Severe count (m)": int(gs6p4["k_severe"]),
         "P_severe (95% CI)": f"{gs6p4['P_jef']:.3f} ({gs6p4['P_ci_lo']:.3f}–{gs6p4['P_ci_hi']:.3f})",
@@ -900,7 +900,7 @@ def build_main_tables_and_S1():
 
 
 def main():
-    print("=== GENERATING UNIFIED 1:1 MAIN FIGURES, SUPP FIGURES, TABLES & S1 (v2.0.1) ===")
+    print("=== GENERATING UNIFIED 1:1 MAIN FIGURES, SUPP FIGURES, TABLES & S1 (v2.0.2) ===")
     make_fig1()
     make_fig2()
     make_fig3()

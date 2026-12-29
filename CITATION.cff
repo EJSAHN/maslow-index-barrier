@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "From ordinal disease scores to probabilistic risk barriers: a model-agnostic framework for ecological risk assessment"
-version: "2.0.1"
+version: "2.0.2"
 message: "If you use this software or workflow, please cite the accompanying manuscript and software release."
 type: software
 authors:
